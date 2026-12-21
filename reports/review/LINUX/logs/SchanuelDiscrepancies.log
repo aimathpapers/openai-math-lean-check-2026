@@ -1,0 +1,28 @@
+Running as unit: run-u32571.service; invocation ID: abd85ecbc49943559d6804eb1b7f319a
+Building ComparatorChallenges.SchanuelDiscrepancies
+[landrun:warn] 2026/12/19 00:49:34 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.SchanuelDiscrepancies
+warning: ComparatorChallenges/SchanuelDiscrepancies.lean:18:8: declaration uses `sorry`
+warning: ComparatorChallenges/SchanuelDiscrepancies.lean:25:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 00:49:36 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.Schanuel.finrank_span_discrepancy, OAI.NumberTheory.Transcendence.Schanuel.exists_derivation_discrepancy_eq, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.SchanuelDiscrepancies
+Building OAI.NumberTheory.Transcendence.Schanuel.Discrepancy
+[landrun:warn] 2026/12/19 00:49:41 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (14907 jobs).
+[landrun:warn] 2026/12/19 00:49:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.Schanuel.finrank_span_discrepancy, OAI.NumberTheory.Transcendence.Schanuel.exists_derivation_discrepancy_eq, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.Schanuel.Discrepancy
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 00:51:31 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 9400782848
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 9min 15.935s
+CPU time consumed: 12min 3.023s
+Memory peak: 512.0K
+Memory swap peak: 0B
+FW: SchanuelDiscrepancies exit 0 after 556 s

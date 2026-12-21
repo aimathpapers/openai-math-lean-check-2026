@@ -1,0 +1,27 @@
+Running as unit: run-u32522.service; invocation ID: 30863d1e972446db9106e7a1df5c9768
+Building ComparatorChallenges.DirichletSevenEighths
+[landrun:warn] 2026/12/18 21:09:57 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.DirichletSevenEighths
+warning: ComparatorChallenges/DirichletSevenEighths.lean:8:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 21:09:59 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.DirichletCharacter.LFunction_ne_zero_of_seven_eighths_lt_re, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.DirichletSevenEighths
+Building OAI.NumberTheory.DirichletL.Nonvanishing
+[landrun:warn] 2026/12/18 21:10:12 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (7059 jobs).
+[landrun:warn] 2026/12/18 21:10:13 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.DirichletCharacter.LFunction_ne_zero_of_seven_eighths_lt_re, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.DirichletL.Nonvanishing
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 21:11:51 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 9058643968
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 8min 4.003s
+CPU time consumed: 10min 28.095s
+Memory peak: 352.0K
+Memory swap peak: 0B
+FW: DirichletSevenEighths exit 0 after 484 s

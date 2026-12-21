@@ -1,0 +1,3 @@
+pass 1: ok 40, kicked 0, failed 0, still to do 0, 2239 s
+G9-H11: 40 ok, 0 failed, 0 kicked by the watchdog, 0 not attempted, of 40; guard tripped: no; 2239 s
+exit 0

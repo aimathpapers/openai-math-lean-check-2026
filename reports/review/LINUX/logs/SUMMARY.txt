@@ -1,0 +1,69 @@
+2026-12-18 17:20:32 ClassicalABC | ClassicalABC exit 0 after 203 s | Your solution is okay! | nanoda: accepts | Memory peak: 500.0K CPU time consumed: 4min
+2026-12-18 17:22:01 CriticalZ3 | CriticalZ3 exit 0 after 50 s | Your solution is okay! | nanoda: accepts | peak 1.5 GB
+2026-12-18 17:25:23 ClassicalABC | ClassicalABC exit 0 after 202 s | Your solution is okay! | nanoda: accepts | peak 4.5 GB CPU time consumed: 4min
+2026-12-18 17:26:27 TorsionFreeHyperbolic | TorsionFreeHyperbolic exit 0 after 64 s | Your solution is okay! | nanoda: accepts | peak 1.7 GB CPU time consumed: 1min
+2026-12-18 17:28:22 PeriodicGroup | PeriodicGroup exit 1 after 115 s |  | nanoda:  | peak 3.2 GB CPU time consumed: 2min
+2026-12-18 17:29:14 ThompsonNonamenability | ThompsonNonamenability exit 0 after 52 s | Your solution is okay! | nanoda: accepts | peak 1.6 GB CPU time consumed: 1min
+2026-12-18 17:31:42 KaplanskyDirectFiniteness | KaplanskyDirectFiniteness exit 0 after 148 s | Your solution is okay! | nanoda: accepts | peak 3.7 GB CPU time consumed: 3min
+2026-12-18 17:33:36 TorsionFreeZeroDivisors | TorsionFreeZeroDivisors exit 0 after 114 s | Your solution is okay! | nanoda: accepts | peak 2.8 GB CPU time consumed: 2min
+2026-12-18 17:34:37 HadwigerCounterexample | HadwigerCounterexample exit 0 after 61 s | Your solution is okay! | nanoda: accepts | peak 1.8 GB CPU time consumed: 1min
+2026-12-18 17:39:08 SidorenkoCounterexample | SidorenkoCounterexample exit 0 after 271 s | Your solution is okay! | nanoda: accepts | peak 2.8 GB CPU time consumed: 5min
+2026-12-18 17:41:11 ComplexCancellation | ComplexCancellation exit 0 after 123 s | Your solution is okay! | nanoda: accepts | peak 2.6 GB CPU time consumed: 2min
+2026-12-18 17:44:32 Rokhlin | Rokhlin exit 0 after 201 s | Your solution is okay! | nanoda: accepts | peak 4.0 GB CPU time consumed: 4min
+2026-12-18 17:47:36 CannonGeometricAction | CannonGeometricAction exit 0 after 184 s | Your solution is okay! | nanoda: accepts | peak 4.0 GB CPU time consumed: 3min
+2026-12-18 17:50:16 UniqueGamesTheorem | UniqueGamesTheorem exit 0 after 160 s | Your solution is okay! | nanoda: accepts | peak 3.9 GB CPU time consumed: 3min
+2026-12-18 17:52:31 LogspaceEquality | LogspaceEquality exit 1 after 135 s |  | nanoda:  | peak 3.7 GB CPU time consumed: 2min
+2026-12-18 17:55:24 CriticalPercolation | CriticalPercolation exit 0 after 173 s | Your solution is okay! | nanoda: accepts | peak 4.0 GB CPU time consumed: 3min
+2026-12-18 18:07:01 SmoothPoincare | SmoothPoincare exit 0 after 697 s | Your solution is okay! | nanoda: accepts | peak 10.0 GB CPU time consumed: 15min
+2026-12-18 18:35:23 SmoothPoincareClearing | SmoothPoincareClearing exit 1 after 1702 s |  | nanoda:  | peak  CPU time consumed: 1h
+2026-12-18 18:39:25 BenjaminiSchramm | BenjaminiSchramm exit 0 after 242 s | Your solution is okay! | nanoda: accepts | peak 13.7 GB CPU time consumed: 4min
+2026-12-18 18:41:47 CayleyPercolation | CayleyPercolation exit 0 after 142 s | Your solution is okay! | nanoda: accepts | peak 3.2 GB CPU time consumed: 2min
+2026-12-18 18:53:44 YamabeFamily | YamabeFamily exit 0 after 717 s | Your solution is okay! | nanoda: accepts | peak 10.3 GB CPU time consumed: 16min
+2026-12-18 18:56:13 KaplanskyFinitelyPresented | KaplanskyFinitelyPresented exit 0 after 148 s | Your solution is okay! | nanoda: accepts | peak 3.7 GB CPU time consumed: 3min
+2026-12-18 18:57:24 OddKaplansky | OddKaplansky exit 0 after 71 s | Your solution is okay! | nanoda: accepts | peak 1.7 GB CPU time consumed: 1min
+2026-12-18 19:00:18 GroupRingDeterminant | GroupRingDeterminant exit 0 after 174 s | Your solution is okay! | nanoda: accepts | peak 4.4 GB CPU time consumed: 3min
+2026-12-18 19:01:10 ListHadwiger | ListHadwiger exit 0 after 52 s | Your solution is okay! | nanoda: accepts | peak 1.6 GB CPU time consumed: 1min
+2026-12-18 19:05:05 OptimalMaxCut | OptimalMaxCut exit 0 after 235 s | Your solution is okay! | nanoda: accepts | peak 5.8 GB CPU time consumed: 4min
+2026-12-18 19:06:17 VertexCover | VertexCover exit 0 after 72 s | Your solution is okay! | nanoda: accepts | peak 2.3 GB CPU time consumed: 1min
+2026-12-18 19:09:13 MinUncut | MinUncut exit 0 after 176 s | Your solution is okay! | nanoda: accepts | peak 4.2 GB CPU time consumed: 3min
+2026-12-18 19:12:33 DirectedFeedback | DirectedFeedback exit 0 after 200 s | Your solution is okay! | nanoda: accepts | peak 5.5 GB CPU time consumed: 4min
+2026-12-18 19:17:56 HoneycombBridgeMassSupport | HoneycombBridgeMassSupport exit 0 after 323 s | Your solution is okay! | nanoda: accepts | peak 6.8 GB CPU time consumed: 6min
+2026-12-18 19:58:13 ErdosReciprocal | ErdosReciprocal exit 0 after 2417 s | Your solution is okay! | nanoda: accepts | peak 27.8 GB CPU time consumed: 56min
+2026-12-18 20:21:30 SubexponentialSAT | SubexponentialSAT exit 1 after 1397 s |  | nanoda:  | peak 29.0 GB CPU time consumed: 28min
+2026-12-18 20:55:05 LocalSmoothing | LocalSmoothing exit 0 after 2015 s | Your solution is okay! | nanoda: accepts | peak 15.6 GB CPU time consumed: 49min
+2026-12-18 21:01:51 SiegelZeros | SiegelZeros exit 0 after 406 s | Your solution is okay! | nanoda: accepts | peak 6.7 GB CPU time consumed: 8min
+2026-12-18 21:09:57 QuasiRiemannHypothesis | QuasiRiemannHypothesis exit 0 after 486 s | Your solution is okay! | nanoda: accepts | peak 10.7 GB CPU time consumed: 10min
+2026-12-18 21:18:01 DirichletSevenEighths | DirichletSevenEighths exit 0 after 484 s | Your solution is okay! | nanoda: accepts | peak 9.1 GB CPU time consumed: 10min
+2026-12-18 21:26:07 HeckeSevenEighths | HeckeSevenEighths exit 0 after 486 s | Your solution is okay! | nanoda: accepts | peak 9.1 GB CPU time consumed: 10min
+2026-12-18 21:28:48 PowerFreeValues | PowerFreeValues exit 0 after 161 s | Your solution is okay! | nanoda: accepts | peak 3.6 GB CPU time consumed: 3min
+2026-12-18 21:39:33 PiExponent | PiExponent exit 0 after 645 s | Your solution is okay! | nanoda: accepts | peak 6.4 GB CPU time consumed: 13min
+2026-12-18 21:42:55 JointDickman | JointDickman exit 0 after 202 s | Your solution is okay! | nanoda: accepts | peak 5.6 GB CPU time consumed: 4min
+2026-12-18 21:47:19 MatrixExponent | MatrixExponent exit 0 after 264 s | Your solution is okay! | nanoda: accepts | peak 6.7 GB CPU time consumed: 5min
+2026-12-18 22:25:02 MatrixFields | MatrixFields exit 0 after 2263 s | Your solution is okay! | nanoda: accepts | peak 5.0 GB CPU time consumed: 53min
+2026-12-18 22:45:51 VPVNP | VPVNP exit 0 after 1249 s | Your solution is okay! | nanoda: accepts | peak 25.7 GB CPU time consumed: 23min
+2026-12-18 22:49:21 EffectiveABC | EffectiveABC exit 0 after 210 s | Your solution is okay! | nanoda: accepts | peak 4.9 GB CPU time consumed: 4min
+2026-12-18 22:53:42 SharpHigherABC | SharpHigherABC exit 0 after 261 s | Your solution is okay! | nanoda: accepts | peak 6.0 GB CPU time consumed: 5min
+2026-12-18 23:00:00 ExtendedRiemannHypothesis | ExtendedRiemannHypothesis exit 0 after 378 s | Your solution is okay! | nanoda: accepts | peak 7.4 GB CPU time consumed: 8min
+2026-12-18 23:05:55 HeckeArtin | HeckeArtin exit 0 after 355 s | Your solution is okay! | nanoda: accepts | peak 6.6 GB CPU time consumed: 7min
+2026-12-18 23:07:51 EffectiveVojta | EffectiveVojta exit 1 after 116 s | does not match betwee | nanoda:  | peak 7.5 GB CPU time consumed: 1min
+2026-12-18 23:09:43 TruncatedVojta | TruncatedVojta exit 1 after 112 s | does not match betwee | nanoda:  | peak 7.6 GB CPU time consumed: 1min
+2026-12-18 23:11:25 UnboundedVojta | UnboundedVojta exit 1 after 102 s | does not match betwee | nanoda:  | peak 6.7 GB CPU time consumed: 1min
+2026-12-18 23:15:43 EffectiveZilberPink | EffectiveZilberPink exit 1 after 258 s | does not match betwee | nanoda:  | peak 25.2 GB CPU time consumed: 4min
+2026-12-18 23:22:28 HoffmanBasis | HoffmanBasis exit 0 after 405 s | Your solution is okay! | nanoda: accepts | peak 7.1 GB CPU time consumed: 8min
+2026-12-18 23:23:45 MinimalFourTermException | MinimalFourTermException exit 1 after 77 s | does not match betwee | nanoda:  | peak 4.7 GB CPU time consumed: 1min
+2026-12-18 23:30:26 ZagierMZV | ZagierMZV exit 0 after 401 s | Your solution is okay! | nanoda: accepts | peak 6.5 GB CPU time consumed: 8min
+2026-12-18 23:37:13 RiemannZetaValues | RiemannZetaValues exit 0 after 407 s | Your solution is okay! | nanoda: accepts | peak 7.0 GB CPU time consumed: 8min
+2026-12-18 23:43:54 CurvePeriodApproximation | CurvePeriodApproximation exit 0 after 401 s | Your solution is okay! | nanoda: accepts | peak 6.8 GB CPU time consumed: 8min
+2026-12-18 23:50:36 CurvePeriodSubspace | CurvePeriodSubspace exit 0 after 402 s | Your solution is okay! | nanoda: accepts | peak 7.0 GB CPU time consumed: 8min
+2026-12-18 23:57:16 PiPolynomialApproximation | PiPolynomialApproximation exit 0 after 400 s | Your solution is okay! | nanoda: accepts | peak 6.6 GB CPU time consumed: 8min
+2026-12-19 00:04:26 ExponentialPowers | ExponentialPowers exit 0 after 430 s | Your solution is okay! | nanoda: accepts | peak 7.0 GB CPU time consumed: 9min
+2026-12-19 00:11:37 TranscendentalExpExp | TranscendentalExpExp exit 0 after 431 s | Your solution is okay! | nanoda: accepts | peak 6.9 GB CPU time consumed: 9min
+2026-12-19 00:18:19 FourExponentials | FourExponentials exit 0 after 402 s | Your solution is okay! | nanoda: accepts | peak 6.5 GB CPU time consumed: 8min
+2026-12-19 00:25:01 ComplexFourExponentials | ComplexFourExponentials exit 0 after 402 s | Your solution is okay! | nanoda: accepts | peak 6.6 GB CPU time consumed: 8min
+2026-12-19 00:31:40 ComplexLogarithms | ComplexLogarithms exit 0 after 399 s | Your solution is okay! | nanoda: accepts | peak 6.6 GB CPU time consumed: 8min
+2026-12-19 00:35:06 PadicLogarithms | PadicLogarithms exit 0 after 206 s | Your solution is okay! | nanoda: accepts | peak 4.5 GB CPU time consumed: 4min
+2026-12-19 00:42:20 AlgebraicIndependenceEPi | AlgebraicIndependenceEPi exit 0 after 434 s | Your solution is okay! | nanoda: accepts | peak 7.0 GB CPU time consumed: 9min
+2026-12-19 00:49:33 AlgebraicIndependenceExpPi | AlgebraicIndependenceExpPi exit 0 after 433 s | Your solution is okay! | nanoda: accepts | peak 7.0 GB CPU time consumed: 9min
+2026-12-19 00:58:49 SchanuelDiscrepancies | SchanuelDiscrepancies exit 0 after 556 s | Your solution is okay! | nanoda: accepts | peak 9.4 GB CPU time consumed: 12min
+2026-12-19 01:08:00 PadicSchanuel | PadicSchanuel exit 0 after 551 s | Your solution is okay! | nanoda: accepts | peak 9.3 GB CPU time consumed: 11min
+2026-12-19 01:17:18 Schanuel | Schanuel exit 0 after 558 s | Your solution is okay! | nanoda: accepts | peak 9.4 GB CPU time consumed: 12min

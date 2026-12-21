@@ -1,0 +1,27 @@
+Running as unit: run-u32569.service; invocation ID: 37c294d299b34bfaad04fb50e5acd8eb
+Building ComparatorChallenges.AlgebraicIndependenceEPi
+[landrun:warn] 2026/12/19 00:35:07 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.AlgebraicIndependenceEPi
+warning: ComparatorChallenges/AlgebraicIndependenceEPi.lean:31:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 00:35:09 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_pi, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.AlgebraicIndependenceEPi
+Building OAI.NumberTheory.Transcendence.Exponential.EulerPi
+[landrun:warn] 2026/12/19 00:35:13 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9727 jobs).
+[landrun:warn] 2026/12/19 00:35:15 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_pi, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.Exponential.EulerPi
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 00:36:37 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 6952579072
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 7min 13.562s
+CPU time consumed: 9min 26.375s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: AlgebraicIndependenceEPi exit 0 after 434 s

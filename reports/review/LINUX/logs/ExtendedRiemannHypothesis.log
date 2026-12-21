@@ -1,0 +1,29 @@
+Running as unit: run-u32532.service; invocation ID: d7584fe7fcfe4da090218d018c552bb6
+Building ComparatorChallenges.ExtendedRiemannHypothesis
+[landrun:warn] 2026/12/18 22:53:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.ExtendedRiemannHypothesis
+warning: ComparatorChallenges/ExtendedRiemannHypothesis.lean:58:8: declaration uses `sorry`
+warning: ComparatorChallenges/ExtendedRiemannHypothesis.lean:81:8: declaration uses `sorry`
+warning: ComparatorChallenges/ExtendedRiemannHypothesis.lean:110:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 22:53:45 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis, OAI.NumberTheory.GRH.generalized_riemann_hypothesis, OAI.NumberTheory.ERH.extended_riemann_hypothesis, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.ExtendedRiemannHypothesis
+Building OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures
+[landrun:warn] 2026/12/18 22:53:59 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (10004 jobs).
+[landrun:warn] 2026/12/18 22:54:02 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis, OAI.NumberTheory.GRH.generalized_riemann_hypothesis, OAI.NumberTheory.ERH.extended_riemann_hypothesis, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 22:55:23 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 7447072768
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6min 17.694s
+CPU time consumed: 8min 6.354s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: ExtendedRiemannHypothesis exit 0 after 378 s

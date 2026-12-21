@@ -1,0 +1,83 @@
+Running as unit: run-u32586.service; invocation ID: d4e42644eb28405fa55fc2c04b9fcdd0
+Building ComparatorChallenges.EffectiveZilberPink
+[landrun:warn] 2026/12/19 14:43:25 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.EffectiveZilberPink
+warning: ComparatorChallenges/EffectiveZilberPink.lean:996:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveZilberPink.lean:1008:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 14:43:27 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_degree_bound, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_optimal_listing, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.EffectiveZilberPink
+Building OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems
+[landrun:warn] 2026/12/19 14:43:37 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (22731 jobs).
+[landrun:warn] 2026/12/19 14:43:41 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_degree_bound, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_optimal_listing, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 14:47:56 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+NANODA-DIAG progress 0/332761 at 0 s
+NANODA-DIAG progress 5000/332761 at 0 s
+NANODA-DIAG progress 10000/332761 at 4 s
+NANODA-DIAG progress 15000/332761 at 7 s
+NANODA-DIAG progress 20000/332761 at 11 s
+NANODA-DIAG progress 25000/332761 at 14 s
+NANODA-DIAG progress 30000/332761 at 17 s
+NANODA-DIAG progress 35000/332761 at 21 s
+NANODA-DIAG progress 40000/332761 at 24 s
+NANODA-DIAG progress 45000/332761 at 29 s
+NANODA-DIAG progress 50000/332761 at 34 s
+NANODA-DIAG progress 55000/332761 at 38 s
+NANODA-DIAG progress 60000/332761 at 40 s
+NANODA-DIAG progress 65000/332761 at 44 s
+NANODA-DIAG progress 70000/332761 at 53 s
+NANODA-DIAG progress 75000/332761 at 66 s
+NANODA-DIAG progress 80000/332761 at 77 s
+NANODA-DIAG progress 85000/332761 at 90 s
+NANODA-DIAG progress 90000/332761 at 98 s
+NANODA-DIAG progress 95000/332761 at 107 s
+NANODA-DIAG progress 100000/332761 at 117 s
+NANODA-DIAG progress 105000/332761 at 128 s
+NANODA-DIAG progress 110000/332761 at 134 s
+NANODA-DIAG progress 115000/332761 at 144 s
+NANODA-DIAG progress 120000/332761 at 151 s
+NANODA-DIAG progress 125000/332761 at 162 s
+NANODA-DIAG progress 130000/332761 at 173 s
+NANODA-DIAG progress 135000/332761 at 189 s
+NANODA-DIAG progress 140000/332761 at 202 s
+NANODA-DIAG progress 145000/332761 at 205 s
+NANODA-DIAG progress 150000/332761 at 212 s
+NANODA-DIAG progress 155000/332761 at 218 s
+NANODA-DIAG progress 160000/332761 at 223 s
+NANODA-DIAG progress 165000/332761 at 233 s
+NANODA-DIAG progress 170000/332761 at 238 s
+NANODA-DIAG progress 175000/332761 at 244 s
+NANODA-DIAG progress 180000/332761 at 251 s
+NANODA-DIAG progress 185000/332761 at 256 s
+NANODA-DIAG progress 190000/332761 at 267 s
+NANODA-DIAG progress 195000/332761 at 275 s
+NANODA-DIAG progress 200000/332761 at 286 s
+NANODA-DIAG progress 205000/332761 at 299 s
+NANODA-DIAG progress 210000/332761 at 308 s
+NANODA-DIAG progress 215000/332761 at 318 s
+NANODA-DIAG progress 220000/332761 at 327 s
+NANODA-DIAG progress 225000/332761 at 338 s
+NANODA-DIAG progress 230000/332761 at 348 s
+NANODA-DIAG progress 235000/332761 at 359 s
+NANODA-DIAG progress 240000/332761 at 374 s
+NANODA-DIAG progress 245000/332761 at 385 s
+NANODA-DIAG progress 250000/332761 at 401 s
+NANODA-DIAG progress 255000/332761 at 424 s
+NANODA-DIAG progress 260000/332761 at 457 s
+NANODA-DIAG progress 265000/332761 at 479 s
+NANODA-DIAG progress 270000/332761 at 637 s
+NANODA-DIAG progress 275000/332761 at 652 s
+NANODA-DIAG progress 280000/332761 at 759 s
+NANODA-DIAG progress 285000/332761 at 913 s
+NANODA-DIAG progress 290000/332761 at 940 s
+NANODA-DIAG progress 295000/332761 at 950 s
+Finished with result: oom-kill
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 29min 5.196s
+CPU time consumed: 29min 3.692s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: EffectiveZilberPink exit 1 after 1745 s

@@ -1,0 +1,43 @@
+modules audited: 1836
+declared in these modules: 18547 theorems, 2552 definitions, 9 opaque, 79 other (inductive types, constructors, recursors, ...)
+AXIOMS DECLARED in these modules: 0
+unsafe constants in these modules: 1
+    _private.Architect.Load.0.Architect.envOfImports.unsafe_1   (in Architect.Load)
+opaque constants: 9
+    _private.Architect.Load.0.Architect.envOfImports.unsafe_impl_2   (in Architect.Load)
+    Architect.moduleBlueprintDocExt   (in Architect.Command)
+    Architect.ProofDocString.proofDocStringExt   (in Architect.Tactic)
+    Architect.CollectUsed.collect   (in Architect.CollectUsed)
+    Erdos970.Mathlib.Tactic.LinearCombinationPrime.expandAdditiveCombo   (in PrimeNumberTheoremAnd.Erdos970.Tactic.AdditiveCombination)
+    Architect.blueprint.ignoreUnknownConstants   (in Architect.Basic)
+    Architect.latexLabelToLeanNamesExt   (in Architect.Basic)
+    Architect.blueprintExt   (in Architect.Basic)
+    Mathlib.Tactic.LinearCombinationPrime.expandAdditiveCombo   (in PrimeNumberTheoremAnd.Tactic.AdditiveCombination)
+modules with separate exported and private parts: 10
+exported constants compared with the full data: 708
+    exported constant missing from full data: 0
+    exported TYPE differs from full type: 0
+    exported VALUE differs from full value (where both present): 0
+    kind pairing inductive (exported) / inductive (full): 20
+    kind pairing axiom (exported) / theorem (full): 80
+    kind pairing definition (exported) / definition (full): 370
+    kind pairing constructor (exported) / constructor (full): 22
+    kind pairing theorem (exported) / theorem (full): 2
+    kind pairing axiom (exported) / definition (full): 182
+    kind pairing recursor (exported) / recursor (full): 20
+    kind pairing axiom (exported) / opaque (full): 12
+distinct outside constants referred to: 10073
+    refers to sorryAx: false
+    refers to Lean.ofReduceBool: false
+    refers to Lean.trustCompiler: false
+    refers to Lean.reduceBool: false
+    refers to Lean.reduceNat: false
+    refers to propext: true
+    refers to Classical.choice: true
+    refers to Quot.sound: false
+outside constants not found in Mathlib/Lean environment: 0
+outside constants that LOOK like axioms at the exported level: 2
+defining modules consulted: 1275
+OUTSIDE AXIOMS actually referred to (from full module data): 2
+    Classical.choice   (in Init.Prelude)
+    propext   (in Init.Core)

@@ -1,0 +1,27 @@
+Running as unit: run-u32554.service; invocation ID: a50d10ead368402f804877d0996e232f
+Building ComparatorChallenges.ZagierMZV
+[landrun:warn] 2026/12/18 23:23:46 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.ZagierMZV
+warning: ComparatorChallenges/ZagierMZV.lean:96:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 23:23:48 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV.zagier_conjecture, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.ZagierMZV
+Building OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV
+[landrun:warn] 2026/12/18 23:23:52 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9629 jobs).
+[landrun:warn] 2026/12/18 23:23:54 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV.zagier_conjecture, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 23:25:10 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 6543585280
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6min 40.954s
+CPU time consumed: 8min 40.085s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: ZagierMZV exit 0 after 401 s

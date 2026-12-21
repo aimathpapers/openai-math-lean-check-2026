@@ -1,0 +1,33 @@
+Running as unit: run-u32527.service; invocation ID: 61f8fdda954947acb5034165bc6877dd
+Building ComparatorChallenges.MatrixExponent
+[landrun:warn] 2026/12/18 21:42:55 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.MatrixExponent
+warning: ComparatorChallenges/MatrixExponent.lean:107:8: declaration uses `sorry`
+warning: ComparatorChallenges/MatrixExponent.lean:118:8: declaration uses `sorry`
+warning: ComparatorChallenges/MatrixExponent.lean:123:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 21:42:57 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.LinearAlgebra.SpectralBooks.square_exponent, OAI.LinearAlgebra.SpectralBooks.dual_exponent, OAI.LinearAlgebra.SpectralBooks.rectangular_exponent, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.MatrixExponent
+Building OAI.LinearAlgebra.SpectralBooks.ExactExponent
+[landrun:warn] 2026/12/18 21:43:02 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [9493/9515] Replayed OAI.LinearAlgebra.MatrixMultiplication.Model
+warning: OAI/LinearAlgebra/MatrixMultiplication/Model.lean:37:7: `eval.match_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+Build completed successfully (9515 jobs).
+[landrun:warn] 2026/12/18 21:43:04 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.LinearAlgebra.SpectralBooks.square_exponent, OAI.LinearAlgebra.SpectralBooks.dual_exponent, OAI.LinearAlgebra.SpectralBooks.rectangular_exponent, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.LinearAlgebra.SpectralBooks.ExactExponent
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 21:44:07 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 6678925312
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 4min 24.784s
+CPU time consumed: 5min 36.190s
+Memory peak: 512.0K
+Memory swap peak: 0B
+FW: MatrixExponent exit 0 after 264 s

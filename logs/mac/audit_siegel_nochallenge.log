@@ -1,0 +1,25 @@
+modules audited: 320
+declared in these modules: 6710 theorems, 1153 definitions, 0 opaque, 31 other (inductive types, constructors, recursors, ...)
+AXIOMS DECLARED in these modules: 0
+unsafe constants in these modules: 0
+opaque constants: 0
+modules with separate exported and private parts: 0
+exported constants compared with the full data: 0
+    exported constant missing from full data: 0
+    exported TYPE differs from full type: 0
+    exported VALUE differs from full value (where both present): 0
+distinct outside constants referred to: 9051
+    refers to sorryAx: false
+    refers to Lean.ofReduceBool: false
+    refers to Lean.trustCompiler: false
+    refers to Lean.reduceBool: false
+    refers to Lean.reduceNat: false
+    refers to propext: true
+    refers to Classical.choice: true
+    refers to Quot.sound: false
+outside constants not found in Mathlib/Lean environment: 0
+outside constants that LOOK like axioms at the exported level: 2
+defining modules consulted: 1408
+OUTSIDE AXIOMS actually referred to (from full module data): 2
+    Classical.choice   (in Init.Prelude)
+    propext   (in Init.Core)

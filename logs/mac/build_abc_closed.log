@@ -1,0 +1,10 @@
+ℹ [9431/9432] Built Check.AbcStatementOnly (3.5s)
+info: Check/AbcStatementOnly.lean:44:0: def G9Stmt.Abc : Prop :=
+∀ (ε : ℝ),
+  0 < ε →
+    ∃ K, ∀ (a b c : ℕ), 0 < a → 0 < b → a.Coprime b → a + b = c → ↑c < K * ↑((a * b * c).primeFactors.prod id) ^ (1 + ε)
+ℹ [9432/9432] Built Check.AbcClosed (3.5s)
+info: Check/AbcClosed.lean:40:0: 'G9Check.abc_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check/AbcClosed.lean:41:0: 'G9Check.abc_finite_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9432 jobs).
+G9-H03: lake build Check.AbcStatementOnly Check.AbcClosed -> exit 0 after 11 s

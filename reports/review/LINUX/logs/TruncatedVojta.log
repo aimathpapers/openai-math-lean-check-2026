@@ -1,0 +1,24 @@
+Running as unit: run-u32535.service; invocation ID: 4772854e8ee34ab7bcb9b84d16c3fe7d
+Building ComparatorChallenges.TruncatedVojta
+[landrun:warn] 2026/12/18 23:07:51 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.TruncatedVojta
+warning: ComparatorChallenges/TruncatedVojta.lean:281:8: declaration uses `sorry`
+warning: ComparatorChallenges/TruncatedVojta.lean:381:8: declaration uses `sorry`
+warning: ComparatorChallenges/TruncatedVojta.lean:405:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 23:07:53 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Vojta.truncated_height_inequality, OAI.NumberTheory.Vojta.height_bound_on_open, OAI.NumberTheory.Vojta.strong_bombieri_lang, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.TruncatedVojta
+Building OAI.NumberTheory.Vojta.Main
+[landrun:warn] 2026/12/18 23:08:06 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (6147 jobs).
+[landrun:warn] 2026/12/18 23:08:07 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Vojta.truncated_height_inequality, OAI.NumberTheory.Vojta.height_bound_on_open, OAI.NumberTheory.Vojta.strong_bombieri_lang, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Vojta.Main
+uncaught exception: Const does not match between challenge and target 'OAI.NumberTheory.Vojta.IsOrder._proof_3'
+CGROUP-PEAK-BYTES 7576252416
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 1min 51.900s
+CPU time consumed: 1min 54.757s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: TruncatedVojta exit 1 after 112 s

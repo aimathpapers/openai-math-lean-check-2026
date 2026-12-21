@@ -1,0 +1,29 @@
+Running as unit: run-u32580.service; invocation ID: 5d38c38b99d745278dcfbcc29fae100d
+Building ComparatorChallenges.EffectiveVojta
+[landrun:warn] 2026/12/19 02:05:20 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.EffectiveVojta
+warning: ComparatorChallenges/EffectiveVojta.lean:1035:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveVojta.lean:1042:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveVojta.lean:1049:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 02:05:22 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.EffectiveVojta.Solvers.coverage, OAI.NumberTheory.EffectiveVojta.Solvers.solve_correct, OAI.NumberTheory.EffectiveVojta.Solvers.prescribed_correct, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.EffectiveVojta
+Building OAI.NumberTheory.EffectiveVojta.SolverTheorems
+[landrun:warn] 2026/12/19 02:05:41 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (10251 jobs).
+[landrun:warn] 2026/12/19 02:05:44 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.EffectiveVojta.Solvers.coverage, OAI.NumberTheory.EffectiveVojta.Solvers.solve_correct, OAI.NumberTheory.EffectiveVojta.Solvers.prescribed_correct, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.EffectiveVojta.SolverTheorems
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 02:07:18 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 8466407424
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 8min 43.643s
+CPU time consumed: 11min 16.968s
+Memory peak: 512.0K
+Memory swap peak: 0B
+FW: EffectiveVojta exit 0 after 523 s

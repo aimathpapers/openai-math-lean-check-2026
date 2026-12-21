@@ -1,0 +1,5 @@
+⚠ [8924/8924] Built ComparatorChallenges.G9NegTest (5.5s)
+warning: ComparatorChallenges/G9NegTest.lean:15:8: declaration uses `sorry`
+warning: ComparatorChallenges/G9NegTest.lean:20:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+G9-H03: lake build ComparatorChallenges.G9NegTest -> exit 0 after 15 s

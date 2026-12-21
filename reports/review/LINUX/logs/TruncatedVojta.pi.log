@@ -1,0 +1,29 @@
+Running as unit: run-u32578.service; invocation ID: 4b5ab84e567045bb991efaca96a5af14
+Building ComparatorChallenges.TruncatedVojta
+[landrun:warn] 2026/12/19 01:46:48 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.TruncatedVojta
+warning: ComparatorChallenges/TruncatedVojta.lean:281:8: declaration uses `sorry`
+warning: ComparatorChallenges/TruncatedVojta.lean:381:8: declaration uses `sorry`
+warning: ComparatorChallenges/TruncatedVojta.lean:405:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 01:46:50 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Vojta.truncated_height_inequality, OAI.NumberTheory.Vojta.height_bound_on_open, OAI.NumberTheory.Vojta.strong_bombieri_lang, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.TruncatedVojta
+Building OAI.NumberTheory.Vojta.Main
+[landrun:warn] 2026/12/19 01:47:03 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (6147 jobs).
+[landrun:warn] 2026/12/19 01:47:04 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Vojta.truncated_height_inequality, OAI.NumberTheory.Vojta.height_bound_on_open, OAI.NumberTheory.Vojta.strong_bombieri_lang, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Vojta.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 01:48:44 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 9362497536
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 9min 50.969s
+CPU time consumed: 12min 27.183s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: TruncatedVojta exit 0 after 591 s

@@ -1,0 +1,6 @@
+challenge module ComparatorChallenges.MatrixFields: 105 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant
+    solution side: theorem in OAI.LinearAlgebra.MatrixFields.Conclusions.AllFieldsBound; statement identical to challenge: true
+constants reached from the statements: 38 declared by the challenge (each compared), 88 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH

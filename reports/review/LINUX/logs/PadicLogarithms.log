@@ -1,0 +1,32 @@
+Running as unit: run-u32568.service; invocation ID: d706099c40a84b95993c1f4732aa81fa
+Building ComparatorChallenges.PadicLogarithms
+[landrun:warn] 2026/12/19 00:31:41 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.PadicLogarithms
+warning: ComparatorChallenges/PadicLogarithms.lean:38:8: declaration uses `sorry`
+warning: ComparatorChallenges/PadicLogarithms.lean:45:8: declaration uses `sorry`
+warning: ComparatorChallenges/PadicLogarithms.lean:54:8: declaration uses `sorry`
+warning: ComparatorChallenges/PadicLogarithms.lean:64:8: declaration uses `sorry`
+warning: ComparatorChallenges/PadicLogarithms.lean:79:8: declaration uses `sorry`
+warning: ComparatorChallenges/PadicLogarithms.lean:93:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 00:31:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms, OAI.NumberTheory.Transcendence.PadicLogarithms.logarithmRelationIdeal, OAI.NumberTheory.Transcendence.PadicLogarithms.logarithmMeasure, OAI.NumberTheory.Transcendence.PadicLogarithms.fourExponentials, OAI.NumberTheory.Transcendence.PadicLogarithms.leopoldt, OAI.NumberTheory.Transcendence.PadicLogarithms.grossKuzmin_localNormLog, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.PadicLogarithms
+Building OAI.NumberTheory.Transcendence.PadicLogarithms.AlgebraicIndependence
+[landrun:warn] 2026/12/19 00:31:51 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (4199 jobs).
+[landrun:warn] 2026/12/19 00:31:52 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms, OAI.NumberTheory.Transcendence.PadicLogarithms.logarithmRelationIdeal, OAI.NumberTheory.Transcendence.PadicLogarithms.logarithmMeasure, OAI.NumberTheory.Transcendence.PadicLogarithms.fourExponentials, OAI.NumberTheory.Transcendence.PadicLogarithms.leopoldt, OAI.NumberTheory.Transcendence.PadicLogarithms.grossKuzmin_localNormLog, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.PadicLogarithms.AlgebraicIndependence
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 00:32:41 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 4511903744
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 3min 26.000s
+CPU time consumed: 4min 19.462s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: PadicLogarithms exit 0 after 206 s

@@ -1,0 +1,12 @@
+Running as unit: run-u32600.service; invocation ID: 7f34594810054ef5bc964f4d245f973e
+start OAI.NumberTheory.Transcendence.IteratedPeriods.FrameComparison
+ok OAI.NumberTheory.Transcendence.IteratedPeriods.FrameComparison [module, imports as exported; 35 constants; 3566 ms]
+REPLAY DONE: 1 ok, 0 failed, of 1
+CGROUP-PEAK-BYTES 2879356928
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 4.361s
+CPU time consumed: 3.111s
+Memory peak: 512.0K
+Memory swap peak: 0B
+FW: replay_fc exit 0 after 4 s

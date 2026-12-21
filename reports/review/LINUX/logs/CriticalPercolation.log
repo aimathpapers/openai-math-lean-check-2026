@@ -1,0 +1,27 @@
+Running as unit: run-u32502.service; invocation ID: 69d588f0fcd947d28584e7f9293542bd
+Building ComparatorChallenges.CriticalPercolation
+[landrun:warn] 2026/12/18 17:52:31 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.CriticalPercolation
+warning: ComparatorChallenges/CriticalPercolation.lean:52:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 17:52:34 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.CriticalPercolation.BondGraph.no_percolation_at_criticality, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.CriticalPercolation
+Building OAI.Probability.CriticalPercolation.Main
+[landrun:warn] 2026/12/18 17:52:40 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9550 jobs).
+[landrun:warn] 2026/12/18 17:52:42 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.CriticalPercolation.BondGraph.no_percolation_at_criticality, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Probability.CriticalPercolation.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 17:53:26 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 4008611840
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 2min 53.288s
+CPU time consumed: 3min 38.303s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: CriticalPercolation exit 0 after 173 s

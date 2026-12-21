@@ -1,0 +1,34 @@
+modules audited: 3247
+declared in these modules: 73230 theorems, 50007 definitions, 1 opaque, 6558 other (inductive types, constructors, recursors, ...)
+AXIOMS DECLARED in these modules: 0
+unsafe constants in these modules: 0
+opaque constants: 1
+    Cslib.Logic.Modal.ext._@.Cslib.Tactic.GrindAttrs.3601018653._hygCtx._hyg.3   (in Cslib.Tactic.GrindAttrs)
+modules with separate exported and private parts: 58
+exported constants compared with the full data: 4136
+    exported constant missing from full data: 0
+    exported TYPE differs from full type: 0
+    exported VALUE differs from full value (where both present): 0
+    kind pairing inductive (exported) / inductive (full): 28
+    kind pairing axiom (exported) / theorem (full): 2262
+    kind pairing definition (exported) / definition (full): 1186
+    kind pairing constructor (exported) / constructor (full): 48
+    kind pairing theorem (exported) / theorem (full): 572
+    kind pairing axiom (exported) / definition (full): 10
+    kind pairing recursor (exported) / recursor (full): 28
+    kind pairing axiom (exported) / opaque (full): 2
+distinct outside constants referred to: 8187
+    refers to sorryAx: false
+    refers to Lean.ofReduceBool: false
+    refers to Lean.trustCompiler: false
+    refers to Lean.reduceBool: false
+    refers to Lean.reduceNat: false
+    refers to propext: true
+    refers to Classical.choice: true
+    refers to Quot.sound: false
+outside constants not found in Mathlib/Lean environment: 0
+outside constants that LOOK like axioms at the exported level: 2
+defining modules consulted: 1022
+OUTSIDE AXIOMS actually referred to (from full module data): 2
+    Classical.choice   (in Init.Prelude)
+    propext   (in Init.Core)

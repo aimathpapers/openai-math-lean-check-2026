@@ -1,0 +1,27 @@
+Running as unit: run-u32575.service; invocation ID: dc94e3dc6eb74da19bcef0bc71b67628
+Building ComparatorChallenges.LogspaceEquality
+[landrun:warn] 2026/12/19 01:19:47 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.LogspaceEquality
+warning: ComparatorChallenges/LogspaceEquality.lean:136:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 01:19:50 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.ExactDerandomization.exact_logarithmic_space_derandomization, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.LogspaceEquality
+Building OAI.Computability.Logspace.Equality
+[landrun:warn] 2026/12/19 01:19:52 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (8962 jobs).
+[landrun:warn] 2026/12/19 01:19:55 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.ExactDerandomization.exact_logarithmic_space_derandomization, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Computability.Logspace.Equality
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 01:20:18 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 4692398080
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 2min 28.167s
+CPU time consumed: 2min 59.180s
+Memory peak: 512.0K
+Memory swap peak: 0B
+FW: LogspaceEquality exit 0 after 148 s

@@ -1,0 +1,22 @@
+Running as unit: run-u32536.service; invocation ID: 90a4639fdea946c8b5c28ffe12080832
+Building ComparatorChallenges.UnboundedVojta
+[landrun:warn] 2026/12/18 23:09:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.UnboundedVojta
+warning: ComparatorChallenges/UnboundedVojta.lean:284:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 23:09:45 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Vojta.Unbounded.relative_truncated_height_inequality, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.UnboundedVojta
+Building OAI.NumberTheory.Vojta.Unbounded.RelativeTruncatedHeight
+[landrun:warn] 2026/12/18 23:09:58 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (5974 jobs).
+[landrun:warn] 2026/12/18 23:09:59 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Vojta.Unbounded.relative_truncated_height_inequality, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Vojta.Unbounded.RelativeTruncatedHeight
+uncaught exception: Const does not match between challenge and target 'OAI.NumberTheory.Vojta.IsOrder._proof_3'
+CGROUP-PEAK-BYTES 6711717888
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 1min 42.694s
+CPU time consumed: 1min 45.568s
+Memory peak: 504.0K
+Memory swap peak: 0B
+FW: UnboundedVojta exit 1 after 102 s

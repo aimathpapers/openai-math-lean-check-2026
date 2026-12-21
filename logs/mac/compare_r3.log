@@ -1,0 +1,84 @@
+=== TorsionFreeHyperbolic
+challenge module ComparatorChallenges.TorsionFreeHyperbolic: 5 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Release075.main
+    solution side: theorem in OAI.GroupTheory.Hyperbolic.Main; statement identical to challenge: true
+constants reached from the statements: 4 declared by the challenge (each compared), 40 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== Rokhlin
+challenge module ComparatorChallenges.Rokhlin: 5 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Rokhlin.mixing_all_finite_orders
+    solution side: theorem in OAI.Dynamics.MultipleMixing.Main; statement identical to challenge: true
+constants reached from the statements: 4 declared by the challenge (each compared), 70 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== SidorenkoCounterexample
+challenge module ComparatorChallenges.SidorenkoCounterexample: 24 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.SidorenkoCounterexample.main
+    solution side: theorem in OAI.Combinatorics.Sidorenko.RandomHost; statement identical to challenge: true
+constants reached from the statements: 14 declared by the challenge (each compared), 67 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== ComplexCancellation
+challenge module ComparatorChallenges.ComplexCancellation: 14 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.ComplexCancellation.main
+    solution side: theorem in OAI.Algebra.AffineCancellation.Main; statement identical to challenge: true
+constants reached from the statements: 13 declared by the challenge (each compared), 80 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== PeriodicGroup
+challenge module ComparatorChallenges.PeriodicGroup: 57 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.SourceBurnside.thm_main
+    solution side: theorem in OAI.GroupTheory.PeriodicGroups.Main; statement identical to challenge: true
+constants reached from the statements: 32 declared by the challenge (each compared), 88 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== ThompsonNonamenability
+challenge module ComparatorChallenges.ThompsonNonamenability: 79 constants; imports: #[Init, Init, Mathlib.Topology.Homeomorph.Lemmas, Mathlib.Topology.Instances.Real.Lemmas, Mathlib.Analysis.Normed.Lp.lpSpace, Mathlib.Analysis.Normed.Operator.Basic]
+theorem OAI.ThompsonNonamenability.thompson_F_nonamenable_composition
+    solution side: theorem in OAI.GroupTheory.Thompson.Main; statement identical to challenge: true
+constants reached from the statements: 24 declared by the challenge (each compared), 140 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== KaplanskyDirectFiniteness
+challenge module ComparatorChallenges.KaplanskyDirectFiniteness: 2 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.KaplanskyCounterexample.main_theorem
+    solution side: theorem in OAI.RingTheory.DirectFiniteness.Main; statement identical to challenge: true
+constants reached from the statements: 1 declared by the challenge (each compared), 34 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== TorsionFreeZeroDivisors
+challenge module ComparatorChallenges.TorsionFreeZeroDivisors: 4 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.TorsionFreeZeroDivisors.main
+    solution side: theorem in OAI.Algebra.GroupRing.Main; statement identical to challenge: true
+constants reached from the statements: 3 declared by the challenge (each compared), 63 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== HadwigerCounterexample
+    solution side: theorem in OAI.Combinatorics.HadwigerCounterexample.Main; statement identical to challenge: true
+theorem OAI.HadwigerCounterexample.not_hadwiger_conjecture
+    solution side: theorem in OAI.Combinatorics.HadwigerCounterexample.Main; statement identical to challenge: true
+constants reached from the statements: 4 declared by the challenge (each compared), 64 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== CannonGeometricAction
+challenge module ComparatorChallenges.CannonGeometricAction: 53 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.CannonRelease.cannon
+    solution side: theorem in OAI.Geometry.Cannon.Main; statement identical to challenge: true
+constants reached from the statements: 37 declared by the challenge (each compared), 140 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== UniqueGamesTheorem
+challenge module ComparatorChallenges.UniqueGamesTheorem: 205 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.UniqueGamesTheorem.theorem11
+    solution side: theorem in OAI.Computability.UniqueGames.Theorem; statement identical to challenge: true
+constants reached from the statements: 73 declared by the challenge (each compared), 127 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+=== LogspaceEquality
+challenge module ComparatorChallenges.LogspaceEquality: 147 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.ExactDerandomization.exact_logarithmic_space_derandomization
+    solution side: theorem in OAI.Computability.Logspace.Equality; statement identical to challenge: true
+constants reached from the statements: 54 declared by the challenge (each compared), 88 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH

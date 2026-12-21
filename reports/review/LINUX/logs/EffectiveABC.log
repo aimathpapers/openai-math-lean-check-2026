@@ -1,0 +1,32 @@
+Running as unit: run-u32530.service; invocation ID: 13562695e5a846448475b24b62e5c10a
+Building ComparatorChallenges.EffectiveABC
+[landrun:warn] 2026/12/18 22:45:51 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.EffectiveABC
+warning: ComparatorChallenges/EffectiveABC.lean:59:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveABC.lean:67:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveABC.lean:73:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveABC.lean:79:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveABC.lean:86:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveABC.lean:96:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 22:45:54 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.ABC.Effective.log_radical_bound, OAI.NumberTheory.ABC.Effective.explicit_abc_bound, OAI.NumberTheory.ABC.Effective.strict_cutoff, OAI.NumberTheory.ABC.Effective.optimal_multiplier, OAI.NumberTheory.ABC.Effective.primrec_maximizers, OAI.NumberTheory.ABC.Effective.primrec_optimum, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.EffectiveABC
+Building OAI.NumberTheory.ABC.Effective.Main
+[landrun:warn] 2026/12/18 22:45:58 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9492 jobs).
+[landrun:warn] 2026/12/18 22:46:00 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.ABC.Effective.log_radical_bound, OAI.NumberTheory.ABC.Effective.explicit_abc_bound, OAI.NumberTheory.ABC.Effective.strict_cutoff, OAI.NumberTheory.ABC.Effective.optimal_multiplier, OAI.NumberTheory.ABC.Effective.primrec_maximizers, OAI.NumberTheory.ABC.Effective.primrec_optimum, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.ABC.Effective.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 22:46:51 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 4935974912
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 3min 29.645s
+CPU time consumed: 4min 25.236s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: EffectiveABC exit 0 after 210 s

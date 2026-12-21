@@ -1,0 +1,89 @@
+Running as unit: run-u32585.service; invocation ID: 9f3d4bc101024a11be0c19bd104199c7
+Building ComparatorChallenges.SmoothPoincareClearing
+[landrun:warn] 2026/12/19 11:22:36 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.SmoothPoincareClearing
+warning: ComparatorChallenges/SmoothPoincareClearing.lean:42:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 11:22:38 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.SmoothPoincareClearing
+Building OAI.Geometry.SmoothPoincareClearing
+[landrun:warn] 2026/12/19 11:22:46 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (8048 jobs).
+[landrun:warn] 2026/12/19 11:22:48 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Geometry.SmoothPoincareClearing
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 11:26:46 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+NANODA-DIAG progress 0/370661 at 0 s
+NANODA-DIAG progress 5000/370661 at 0 s
+NANODA-DIAG progress 10000/370661 at 1 s
+NANODA-DIAG progress 15000/370661 at 2 s
+NANODA-DIAG progress 20000/370661 at 5 s
+NANODA-DIAG progress 25000/370661 at 8 s
+NANODA-DIAG progress 30000/370661 at 10 s
+NANODA-DIAG progress 35000/370661 at 13 s
+NANODA-DIAG progress 40000/370661 at 17 s
+NANODA-DIAG progress 45000/370661 at 23 s
+NANODA-DIAG progress 50000/370661 at 26 s
+NANODA-DIAG progress 55000/370661 at 29 s
+NANODA-DIAG progress 60000/370661 at 33 s
+NANODA-DIAG progress 65000/370661 at 39 s
+NANODA-DIAG progress 70000/370661 at 49 s
+NANODA-DIAG progress 75000/370661 at 62 s
+NANODA-DIAG progress 80000/370661 at 70 s
+NANODA-DIAG progress 85000/370661 at 81 s
+NANODA-DIAG progress 90000/370661 at 94 s
+NANODA-DIAG progress 95000/370661 at 102 s
+NANODA-DIAG progress 100000/370661 at 116 s
+NANODA-DIAG progress 105000/370661 at 128 s
+NANODA-DIAG progress 110000/370661 at 142 s
+NANODA-DIAG progress 115000/370661 at 250 s
+NANODA-DIAG progress 120000/370661 at 292 s
+NANODA-DIAG progress 125000/370661 at 355 s
+NANODA-DIAG progress 130000/370661 at 551 s
+NANODA-DIAG progress 135000/370661 at 557 s
+NANODA-DIAG progress 140000/370661 at 716 s
+NANODA-DIAG progress 145000/370661 at 1134 s
+NANODA-DIAG progress 150000/370661 at 1469 s
+NANODA-DIAG progress 155000/370661 at 1507 s
+NANODA-DIAG progress 160000/370661 at 1831 s
+NANODA-DIAG progress 165000/370661 at 1855 s
+NANODA-DIAG progress 170000/370661 at 1980 s
+NANODA-DIAG progress 175000/370661 at 2694 s
+NANODA-DIAG progress 180000/370661 at 3304 s
+NANODA-DIAG progress 185000/370661 at 3614 s
+NANODA-DIAG progress 190000/370661 at 3899 s
+NANODA-DIAG progress 195000/370661 at 4979 s
+NANODA-DIAG progress 200000/370661 at 5572 s
+NANODA-DIAG progress 205000/370661 at 6378 s
+NANODA-DIAG progress 210000/370661 at 7216 s
+NANODA-DIAG progress 215000/370661 at 7604 s
+NANODA-DIAG progress 220000/370661 at 7667 s
+NANODA-DIAG progress 225000/370661 at 7676 s
+NANODA-DIAG progress 230000/370661 at 7718 s
+NANODA-DIAG progress 235000/370661 at 7830 s
+NANODA-DIAG progress 240000/370661 at 7838 s
+NANODA-DIAG progress 245000/370661 at 7899 s
+NANODA-DIAG progress 250000/370661 at 7912 s
+NANODA-DIAG progress 255000/370661 at 7936 s
+NANODA-DIAG progress 260000/370661 at 8153 s
+NANODA-DIAG progress 265000/370661 at 9418 s
+NANODA-DIAG progress 270000/370661 at 9681 s
+NANODA-DIAG progress 275000/370661 at 10042 s
+NANODA-DIAG progress 280000/370661 at 10434 s
+NANODA-DIAG progress 285000/370661 at 10721 s
+NANODA-DIAG progress 290000/370661 at 10755 s
+NANODA-DIAG progress 295000/370661 at 10774 s
+NANODA-DIAG progress 300000/370661 at 11315 s
+NANODA-DIAG def_eq failed while checking _private.OAI.Geometry.ExoticSphere.SlotAction.BaseChange.0.OAI.Geometry.ExoticSphere.SlotAction.PolynomialAction.baseChange_fixed
+
+thread 'thread_0' (2325951) panicked at src/tc.rs:1020:13:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+CGROUP-PEAK-BYTES 38563614720
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=143
+Service runtime: 3h 20min 49.384s
+CPU time consumed: 3h 20min 51.814s
+Memory peak: 512.0K
+Memory swap peak: 0B
+FW: SmoothPoincareClearing exit 143 after 12050 s

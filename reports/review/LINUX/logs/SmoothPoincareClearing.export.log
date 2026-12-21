@@ -1,0 +1,12 @@
+module: OAI.Geometry.SmoothPoincareClearing
+targets: Quot Quot.mk Quot.lift Quot.ind OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+/dev/nvme0n1p2  7.3T  1.2T  5.8T  17% /
+Running as unit: run-u32595.service; invocation ID: ae9a71b3bd584536bf6eaf0b754cf8b3
+CGROUP-PEAK-BYTES 18331529216
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 2min 33.854s
+CPU time consumed: 2min 27.361s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: export exit 0 after 154 s, 4755187505 bytes

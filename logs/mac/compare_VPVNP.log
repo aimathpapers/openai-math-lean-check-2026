@@ -1,0 +1,6 @@
+challenge module ComparatorChallenges.VPVNP: 7 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Computability.VPVNP.Standalone.vp_ne_vnp
+    solution side: theorem in OAI.Computability.VPVNP.ClassSeparation; statement identical to challenge: true
+constants reached from the statements: 6 declared by the challenge (each compared), 85 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH

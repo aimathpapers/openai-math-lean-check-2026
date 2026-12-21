@@ -1,0 +1,46 @@
+modules audited: 1617
+declared in these modules: 72777 theorems, 30847 definitions, 5 opaque, 3892 other (inductive types, constructors, recursors, ...)
+AXIOMS DECLARED in these modules: 0
+unsafe constants in these modules: 0
+opaque constants: 5
+    OAI.SourceBurnside.SourceMachine.localCircuit   (in OAI.GroupTheory.PeriodicGroups.Machines.TimedExecution)
+    OAI.SourceBurnside.SourceMachine.coding   (in OAI.GroupTheory.PeriodicGroups.Machines.TimedExecution)
+    _private.OAI.Computability.UniqueGames.PCP.RoundSize.0.OAI.UniqueGamesTheorem.Foundations.PCP.RoundSize.lockedNat   (in OAI.Computability.UniqueGames.PCP.RoundSize)
+    OAI.UniqueGamesTheorem.Foundations.PCP.TableIteration.degreeData   (in OAI.Computability.UniqueGames.PCP.TableIteration)
+    OAI.UniqueGamesTheorem.Foundations.PCP.RoundTables.fixedWalkParameter   (in OAI.Computability.UniqueGames.PCP.RawInitialTablesLemmas)
+modules with separate exported and private parts: 0
+exported constants compared with the full data: 0
+    exported constant missing from full data: 0
+    exported TYPE differs from full type: 0
+    exported VALUE differs from full value (where both present): 0
+distinct outside constants referred to: 16134
+    refers to sorryAx: false
+    refers to Lean.ofReduceBool: false
+    refers to Lean.trustCompiler: false
+    refers to Lean.reduceBool: false
+    refers to Lean.reduceNat: false
+    refers to propext: true
+    refers to Classical.choice: true
+    refers to Quot.sound: false
+outside constants not found in Mathlib/Lean environment: 53
+    OAI.NumberTheory.ABC.Effective.heightThreshold
+    G9Derived.SchanuelConstants.algebraicIndependent_of_schanuel
+    G9Derived.PowerfulTriples.rad_pow
+    G9Derived.ErdosWoodsThree.rad_dvd_sub
+    G9Derived.Brocard.rad_pow
+    G9Derived.SchanuelConstants.SchanuelHyp
+    G9Derived.ErdosWoodsThree.rad
+    OAI.PiExponent.abs_sin_lower_integerDistance
+    OAI.NumberTheory.ABC.Effective.eta
+    G9Derived.PowerfulTriples.pairwise_coprime_one
+    OAI.NumberTheory.ABC.Effective.cutoff
+    OAI.NumberTheory.ABC.Effective.wittLength._proof_1
+    G9Derived.FermatCatalan.rad_le
+    G9Derived.SchanuelConstants.algebraicIndependent_real
+    OAI.NumberTheory.ABC.Effective.wittLength
+outside constants that LOOK like axioms at the exported level: 2
+defining modules consulted: 1945
+OUTSIDE AXIOMS actually referred to (from full module data): 2
+    Classical.choice   (in Init.Prelude)
+    propext   (in Init.Core)
+exit 0 after 374 s

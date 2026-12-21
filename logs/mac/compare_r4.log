@@ -1,0 +1,16 @@
+=== SmoothPoincare
+challenge module ComparatorChallenges.SmoothPoincare: 7 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Geometry.SmoothPoincare.smooth_dimension_four_false
+    solution side: theorem in OAI.Geometry.SmoothPoincare; statement identical to challenge: true
+constants reached from the statements: 1 declared by the challenge (each compared), 69 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== CriticalPercolation
+challenge module ComparatorChallenges.CriticalPercolation: 44 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.CriticalPercolation.BondGraph.no_percolation_at_criticality
+    solution side: theorem in OAI.Probability.CriticalPercolation.Main; statement identical to challenge: true
+constants reached from the statements: 15 declared by the challenge (each compared), 62 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0

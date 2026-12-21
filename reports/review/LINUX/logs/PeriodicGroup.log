@@ -1,0 +1,30 @@
+Running as unit: run-u32491.service; invocation ID: c90b55fe66b04c128366fefad80fb0ec
+Building ComparatorChallenges.PeriodicGroup
+[landrun:warn] 2026/12/18 17:26:27 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.PeriodicGroup
+warning: ComparatorChallenges/PeriodicGroup.lean:51:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 17:26:30 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.SourceBurnside.thm_main, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.PeriodicGroup
+Building OAI.GroupTheory.PeriodicGroups.Main
+[landrun:warn] 2026/12/18 17:26:33 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (8986 jobs).
+[landrun:warn] 2026/12/18 17:26:35 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.SourceBurnside.thm_main, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.GroupTheory.PeriodicGroups.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 17:26:58 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+
+thread 'thread_2' (3939495) has overflowed its stack
+fatal runtime error: stack overflow, aborting
+nanoda kernel rejected the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+uncaught exception: nanoda exited with 134
+CGROUP-PEAK-BYTES 3170598912
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 1min 55.507s
+CPU time consumed: 2min 14.287s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: PeriodicGroup exit 1 after 115 s

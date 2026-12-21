@@ -1,0 +1,23 @@
+Running as unit: run-u32581.service; invocation ID: 90392e0bc7de4fa188e91cc103bfecde
+Building ComparatorChallenges.EffectiveZilberPink
+[landrun:warn] 2026/12/19 02:14:04 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.EffectiveZilberPink
+warning: ComparatorChallenges/EffectiveZilberPink.lean:996:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveZilberPink.lean:1008:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 02:14:06 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_degree_bound, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_optimal_listing, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.EffectiveZilberPink
+Building OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems
+[landrun:warn] 2026/12/19 02:14:15 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (22731 jobs).
+[landrun:warn] 2026/12/19 02:14:19 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_degree_bound, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_optimal_listing, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 02:18:31 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Finished with result: oom-kill
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 13min 46.502s
+CPU time consumed: 39min 16.980s
+Memory peak: 56.0G
+Memory swap peak: 0B
+FW: EffectiveZilberPink exit 1 after 827 s

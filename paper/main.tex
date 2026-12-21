@@ -1,0 +1,307 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{amsmath,amssymb}
+
+\setlist{itemsep=2pt,topsep=4pt}
+\emergencystretch=3em
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+
+\title{Notes from an independent check of OpenAI's Lean proofs\\
+of the \textit{abc} conjecture and 67 other claims}
+\author{\todo{Author name}\\\small\url{https://beyond-plausible.com}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+On 12 December 2026 OpenAI published Lean~4 proofs claimed for the \textit{abc} conjecture, an extended
+Riemann hypothesis, Schanuel's conjecture and many other results, with 455 ``Comparator challenge''
+statements against which they can be checked mechanically. Several independent checks have since been
+published, most extensively by A.~Sutherland, who has run Lean's \code{lake comparator} and several
+independent kernels on the \textit{abc}, ERH, Schanuel, Vojta, Zilber--Pink and other families. Earlier
+bulk Comparator runs by others cover most of the remaining challenges, on October snapshots of the
+repository. This note records a further independent check, made between 12 and 21 December on the
+12~December commit, and the few things it adds to what is already public.
+(i) Replication: of 68 challenges, 66 pass both Lean's kernel and \textsf{nanoda}, and no proof was
+rejected by either kernel. (ii) Four challenges for which we found no other public check pass:
+\code{VPVNP} (VP${}\neq{}$VNP), \code{YamabeFamily}, \code{ErdosReciprocal} and \code{SmoothPoincareClearing}.
+(iii) A kernel replay of all 46{,}808 compiled OpenAI modules ``as compiled'', which finishes where
+full-body replay runs out of memory. (iv) Statement observations: three December statements come
+from an unpublished source document, although OpenAI's scope notes file them under the published
+papers, and three outer hypotheses are never shown to be satisfiable in Lean. (v) A false rejection by
+\textsf{nanoda} caused by its eager substitution of \code{let} values, reproduced with Lean's own kernel.
+An open \textsf{nanoda} pull request removes this cause, but reports only performance failures.
+\end{abstract}
+
+\section{Background and prior checks}\label{sec:prior}
+
+OpenAI's release (commit \code{2c4c41bc}, merged as \code{0a7d702} on 12 December 2026) adds twelve
+manuscripts and about 4.45 million lines of Lean (package \code{OAI}, Lean v4.34.1, Mathlib \code{d13f23b}).
+The directory \code{lean/ComparatorChallenges/} holds 455 challenge statements. Each configuration names
+a solution module and the theorems to check, and allows only the axioms \code{propext}, \code{Quot.sound}
+and \code{Classical.choice}; 443 of them switch off the independent kernel \textsf{nanoda}. Comparator
+checks that each solution theorem has exactly the challenge's type, that every definition the challenge
+relies on agrees, and that only allowed axioms are used, then replays the proofs in one or more kernels.
+The standalone tool has since been merged into Lean as \code{lake comparator} (v4.35.0), whose
+\code{-{}-paranoid} mode bundles several independent kernels~\cite{v435}. OpenAI published no build or
+checking results; on 15 December (commit \code{d8a83e9}) it edited several challenge files to remove
+spurious mismatches on auxiliary proofs (\S\ref{sec:results}).
+
+Public checks we know of, as of 21 December 2026:
+\begin{itemize}
+\item A.~Sutherland's pages~\cite{drew}: \textit{abc} (4 challenges), ERH (2), Schanuel (9), Leopoldt and
+  related (8), Vojta (3), Zilber--Pink (1), the exotic 4-sphere, and later batches (Beal, BSD). They use
+  \code{lake comparator} v4.36, \textsf{lean4lean}, \textsf{nanoda}, \textsf{con-leche}, \textsf{con-ron}, the paranoid kernel and
+  \code{leanchecker}, on machines with 192 cores and 384\,GB. Every challenge passes.
+\item M.~Rubinstein's ERH check~\cite{rubinstein}, published on 12 December, with Comparator and several
+  kernels.
+\item Two bulk Comparator runs, with \textsf{nanoda} on, over about 416 challenges of October snapshots of the
+  repository~\cite{certmachine,libspec}.
+\item An AI-assisted reading of the 405 October statements against their papers, posted on the Lean
+  Zulip~\cite{zulipaudit}. It found no false, vacuous or trivially true statement, but it predates the
+  December families.
+\end{itemize}
+Expert commentary on the mathematics has been cautious. We know of no published mathematical
+review of the \textit{abc}, ERH or Schanuel manuscripts. Our check does not change that.
+
+\section{What we did}\label{sec:method}
+
+\paragraph{Build and audit (macOS).}
+We used a fresh build folder with its own Lake configuration rather than OpenAI's: upstream Mathlib
+\code{d13f23b}, plus a few upstream libraries fetched as pinned tarballs with OpenAI's patches applied as
+text. All builds ran sandboxed, with no network and with writes only to the build folder, on a Mac with
+512\,GB of memory. The \textit{abc} closure (507 modules) compiled in 322\,s. In all, 46{,}808 compiled
+OpenAI modules were produced; the whole library was never built. An audit of the compiled data, not
+just the source, found no declared axioms, no \code{unsafe} declarations and no use of \code{sorryAx},
+\code{Lean.ofReduceBool} or \code{Lean.trustCompiler}. Every headline theorem depends on exactly the
+three standard axioms.
+
+\paragraph{Kernel replay ``as compiled''.}
+Lean's module system lets a library hide definition bodies from importers. When a module is compiled,
+its imports are loaded at the \emph{exported} level, so the kernel sees only the bodies the library
+chooses to expose. The stock checker, and any checker that reads a full export, sees every body. That
+is sound, but the kernel's lazy unfolding can then wander into definitions it never saw during
+compilation, and on this library it often blows up. Sutherland reports whole-closure
+\code{leanchecker -{}-fresh} replays that ran out of memory after 24 hours (Schanuel) or were stopped
+after 7 hours (Zilber--Pink), recorded as ``not a verdict''. One parallel stock run of ours crashed
+a 512\,GB machine. We therefore wrote a replay tool that rebuilds, module by module, the environment
+the compiler had. It then re-checks every constant the module declares, proofs included, in a fresh
+kernel process with memory and time limits. Every one of the 46{,}808 compiled OpenAI modules passed. This
+is a sound modular check: making a definition transparent only adds definitional equalities, so a proof
+accepted with some bodies hidden is valid with them visible, and each hidden body is itself checked in
+its own module.
+
+\paragraph{Statements.}
+On the Mac we compared statements with a stand-in for Comparator (types identical, challenge
+definitions identical, outside constants from the same modules). All 68 matched. For the headline
+results we also wrote independent Mathlib-only restatements and proved them from OpenAI's theorems:
+the three \textit{abc} statements of \textsf{formal-conjectures}, Mathlib's \code{RiemannHypothesis}, a
+critical-line ERH, the explicit \textit{abc} bound written out, and Schanuel. Agents under our direction also
+reviewed whether the OpenAI-specific statements match the manuscripts and have content
+(\S\ref{sec:statements}).
+
+\paragraph{Comparator with two kernels (Linux).}
+On a Linux desktop (AMD Ryzen AI Max+ 395, 125\,GB, about 56\,GB usable), we built Comparator from source:
+the standalone tool at commit \code{865edc1}, which runs Lean v4.35.0, with \textsf{lean4export} retargeted to
+v4.34.1, \textsf{landrun} and \textsf{nanoda} 0.4.33. Each run was confined by systemd: no network or local
+sockets, a 56\,GB memory cap, no swap and a time limit. We enabled \textsf{nanoda} and ran all 68 challenges
+on commit \code{0a7d702}.
+
+\section{Results}\label{sec:results}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{p{9.6cm}r}
+\toprule
+Outcome (Lean's kernel and \textsf{nanoda}) & Challenges\\
+\midrule
+Unmodified Comparator: both kernels accept & 59\\
+Same, with \textsf{nanoda} given a 1\,GiB thread stack & 3\\
+Comparator ignoring proofs of auxiliary theorems: both kernels accept & 4\\
+Lean's kernel accepts; \textsf{nanoda} accepts every declaration but one theorem & 1\\
+Neither kernel finishes within 56\,GB & 1\\
+\bottomrule
+\end{tabular}
+\caption{Comparator on 68 challenges of commit \code{0a7d702}. The appendix lists each challenge and any
+other public check of it.}
+\label{tab:summary}
+\end{table}
+
+\begin{itemize}
+\item \textbf{\textit{abc}.} \code{ClassicalABC}, whose three statements are those of DeepMind's
+  \textsf{formal-conjectures}, passes with both kernels (202\,s, 4.5\,GB). So does the explicit version,
+  whose constant is a tower of exponentials. This replicates Sutherland's result.
+\item \textbf{Stack.} \textsf{nanoda}'s default 32\,MiB stack overflows on three proofs. The issue is known
+  (\textsf{nanoda} issues 61 and 80; Lean issue 16290).
+\item \textbf{Auxiliary proofs.} The three Vojta challenges and \code{MinimalFourTermException} fail the
+  unmodified Comparator before any kernel runs. The challenge files import all of Mathlib, so instance
+  search produces auxiliary proof terms (\code{\_proof\_N}) different from the solution's. Comparator
+  compares them exactly, a known limitation (Comparator issue 59). \code{EffectiveZilberPink} also
+  differs in universe-parameter names. These are the mismatches OpenAI's 15 December edits address. We
+  instead used a one-rule variant that ignores the bodies of auxiliary \emph{theorems}, which are
+  proof-irrelevant, while comparing everything else exactly.
+\item \textbf{\code{EffectiveZilberPink}.} Both kernels run out of memory at 56\,GB. Sutherland reports a
+  pass on 384\,GB machines with the v4.36 kernels (Lean's kernel 3\,h~12\,min; \textsf{nanoda} 10~min).
+  We identify the responsible lemma in \S\ref{sec:fullbody}.
+\end{itemize}
+
+\section{What this adds}
+
+\subsection{Four challenges with no other public check}
+We found no other public check of these four, and no passing run of \code{ErdosReciprocal}:
+\begin{itemize}
+\item \code{VPVNP} (VP${}\ne{}$VNP over every field, in Valiant's nonuniform model) passes with both
+  kernels. On the Mac we also proved from OpenAI's definitions that VP${}\subseteq{}$VNP and exhibited a
+  family in VNP but not in VP.
+\item \code{YamabeFamily} and \code{ErdosReciprocal} pass with both kernels.
+\item \code{SmoothPoincareClearing} (a second, independent proof that the smooth 4-dimensional Poincaré
+  conjecture fails) passes with Lean's kernel (8\,h, 35\,GB). \textsf{nanoda} accepts all 370{,}660 of its
+  declarations except one theorem, rejected for the reason in \S\ref{sec:let}.
+\end{itemize}
+Our runs of the other challenges are on the December commit; the bulk runs are on October snapshots.
+
+\subsection{Statement provenance and content}\label{sec:statements}
+\begin{itemize}
+\item \textbf{Provenance.} \code{UnboundedVojta} (a relative, degree-uniform Vojta inequality),
+  \code{SharpHigherABC} (``Theorem~B'': \textit{abc} uniform over all number fields, with no exceptional set)
+  and \code{MinimalFourTermException} appear in none of the twelve 11 December manuscripts. OpenAI's proof
+  comments cite an unpublished document, ``Main'', by line numbers and labels, and one of those labels occurs in none
+  of the repository's 8{,}331 \code{.tex} files. Yet \code{lean/docs/383.md} lists all three under the
+  published papers. Their statements can therefore not be compared with a source.
+\item \textbf{Inhabitedness.} The truncated-Vojta theorems quantify over a log pair, the effective-Vojta
+  ones over a \code{Problem}, and the effective Zilber--Pink ones over a \code{System} of algebraic models for
+  every Shimura datum and level. No instance of any of the three is constructed in Lean. If one of
+  these types were empty, its theorems would hold vacuously, and the proofs would not notice.
+  For truncated Vojta this is partly mitigated: its specialisation to $\mathbb{P}^1$ minus three points
+  implies \textit{abc}, which we proved in Lean from the statement given the standard facts about
+  $\mathbb{P}^1$ that it needs.
+\item \textbf{Standard statements.} \textit{abc}, RH and ERH, Schanuel, the Siegel-zero bound, the zero-free
+  region $\operatorname{Re}s>7/8$, the irrationality measure of $\pi$, power-free values and the joint Dickman law
+  are stated in Mathlib terms and match their usual forms. For the Hecke $L$-function of
+  $\mathbb{Q}(\sqrt{-3})$ we proved in Lean that the challenge's definition is the usual Dirichlet series, with
+  the stated continuation and residue. We re-encoded the claimed matrix-multiplication exponent
+  $\omega=9/4$ independently. That claim asserts both a new algorithm and an arithmetic-circuit lower bound
+  $N^{2.25-o(1)}$, far beyond any published lower bound.
+\item \textbf{Derived statements.} From OpenAI's theorems we derived, and kernel-checked, fifteen further
+  statements: for example finiteness for the Brocard and Pillai equations from \textit{abc}, and the
+  Lindelöf hypothesis from RH. We also derived Alpöge's 7 December ERH statement, a weaker statement with no
+  functional equation, using our own proof that Dedekind zeta functions do not vanish on
+  $\operatorname{Re}s\ge 1$.
+\end{itemize}
+These reviews were drafted by AI agents. The provenance finding was confirmed directly. The detailed
+comparisons with the manuscripts have not been re-checked line by line by a person.
+
+\subsection{A false rejection in \textsf{nanoda}, reproduced with Lean's kernel}\label{sec:let}
+\textsf{nanoda} rejects the private theorem \code{PolynomialAction.baseChange\_fixed} in
+\code{SmoothPoincareClearing}. Its proof contains \code{let j' : FunctorOverHom C D := FunctorOver.of j}. The
+declared type unfolds to \code{FunctorOver C D (fun i => i)}, the value's own type is
+\code{FunctorOver C D j.obj}, and the object type is \code{PUnit}.
+\begin{itemize}
+\item Lean's kernel keeps the declared type, so it needs $\code{s.obj}\equiv\code{fun i => i}$, which holds by
+  eta and unit-eta.
+\item \textsf{nanoda}'s \code{infer\_let} substitutes the value and re-infers its type, so it needs
+  $\code{s.obj}\equiv\code{j.obj}$. Both sides equal \code{fun i => i}, but neither is a lambda, so no rule applies.
+\end{itemize}
+Definitional equality, as the algorithm computes it, is not transitive here. A probe confirmed each step
+with Lean's own kernel:
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Check (Lean v4.34.1 kernel) & Result\\
+\midrule
+\code{s.obj =?= fun i => i}; \ \code{j.obj =?= fun i => i} & true; true\\
+\code{s.obj =?= j.obj} & \textbf{false}\\
+the stored proof term & accepted (27\,ms)\\
+the same term with every \code{let} substituted into its body & \textbf{rejected}, at the same argument\\
+\bottomrule
+\end{tabular}
+\end{center}
+The open \textsf{nanoda} pull request 71~\cite{pr71} replaces this eager substitution with a local definition,
+as in Lean's kernel. Its motivation is entirely performance: stack overflows, and memory past 50\,GB. This
+case shows that the substitution can also make \textsf{nanoda} reject a valid proof. It is a completeness gap,
+not a soundness one.
+
+\subsection{One lemma behind the Zilber--Pink memory blow-up}\label{sec:fullbody}
+A traced \textsf{nanoda} run on \code{EffectiveZilberPink} names the declaration responsible: the 13-line lemma
+\code{CohomologyFiber.field}, whose proof ends with \code{exact $\langle$.rfl, .rfl$\rangle$}. Earlier declarations took
+milliseconds; this one grew from 4.7\,GB to the 56\,GB cap in ten minutes. With Lean's kernel, on the same
+machine:
+\begin{center}
+\begin{tabular}{p{8.4cm}p{5.6cm}}
+\toprule
+Environment & Lean v4.34.1 kernel\\
+\midrule
+imports as the compiler loads them (unexposed bodies hidden) & whole module (35 constants) accepted in 3.6\,s, 2.9\,GB\\
+every body visible, as in a full export & out of memory at 14\,GB in 87\,s; at 56\,GB in 385\,s\\
+\bottomrule
+\end{tabular}
+\end{center}
+This is a concrete instance of the effect reported in Lean issue 17213~\cite{lean17213}: with every body
+visible, lazy delta reduction can take exponentially longer than with bodies hidden. A pinpointed
+lemma may help whoever works on it. Sutherland's pass shows that enough memory gets through.
+
+\section{What this does not establish}
+For \textit{abc}, two independent kernels accept a proof of the standard \textsf{formal-conjectures} statement,
+using only the three standard axioms, on a build we made from source. What remains to be trusted is the
+kernels, the exporter and Comparator, the Mathlib definitions used in the statement, and our build. This
+replicates published results. It says nothing about whether anyone understands the proofs, and as far as
+we know no mathematician has reviewed the manuscripts. It also says nothing about the 387 challenges we
+did not run, or about what the OpenAI-specific statements mean beyond \S\ref{sec:statements}.
+
+\section{Reproducibility and disclosure}
+Scripts (sandbox, audit, as-compiled replay, Comparator runners, the probes of \S\ref{sec:let} and
+\S\ref{sec:fullbody}), logs and working reports are at \todo{GitHub URL}. Apart from short excerpts of challenge statements
+quoted in probe files (Apache-2.0), they contain no OpenAI code. The
+checks were planned and carried out by AI agents (Anthropic's Claude) under the author's direction, on the
+author's machines. Every number here comes from a log in the repository. Anthropic employs Levent
+Alpöge, who announced competing claims on 7 December. \todo{Author's affiliations and conflicts, if any.}
+
+\paragraph{Acknowledgements.} We are grateful to the authors of Lean, Mathlib, Comparator,
+\textsf{nanoda}, \textsf{lean4export}, \textsf{landrun} and \textsf{formal-conjectures}, and to those who published their checks
+first.
+
+\begin{thebibliography}{99}
+\bibitem{oai} OpenAI, \code{openai/math}, commits \code{0a7d702} (12 Dec.\ 2026) and \code{d8a83e9} (15 Dec.\ 2026). \url{https://github.com/openai/math}
+\bibitem{drew} A.~V.~Sutherland, check pages for the OpenAI and Alpöge releases. \url{https://math.mit.edu/~drew/}
+\bibitem{rubinstein} M.~Rubinstein, OpenAI ERH Lean check. \url{https://mrubinst.github.io/openai-erh-lean-check/}
+\bibitem{certmachine} \code{carlostoledo1891/cert-machine}, \code{certs/openai-math-kernel.json} (openai/math \code{fd4aeeb2}, Oct.\ 2026). \url{https://github.com/carlostoledo1891/cert-machine}
+\bibitem{libspec} \code{marleymcwilliams/LibSpec}, \code{pilot/data/comparator-results.json} (openai/math \code{7ef5c0cc}, Oct.\ 2026). \url{https://github.com/marleymcwilliams/LibSpec}
+\bibitem{zulipaudit} Statement audit of the OpenAI challenges (October 2026), Lean Zulip. \url{https://leanprover.zulipchat.com/user_uploads/3121/dAZEfE9dCczTF5qxWVF7QZKk/openai-math-lean-statements.pdf}
+\bibitem{v435} Lean v4.35.0 release notes. \url{https://lean-lang.org/doc/reference/latest/releases/v4.35.0/}
+\bibitem{comparator} Comparator. \url{https://github.com/leanprover/comparator} (archived; issues 58, 59)
+\bibitem{nanoda} C.~Bailey, \textsf{nanoda\_lib}. \url{https://github.com/ammkrn/nanoda_lib} (issues 61, 80)
+\bibitem{pr71} \textsf{nanoda\_lib} pull request 71. \url{https://github.com/ammkrn/nanoda_lib/pull/71}
+\bibitem{lean17213} Lean 4 issue 17213. \url{https://github.com/leanprover/lean4/issues/17213}; see also issue 16290.
+\bibitem{fc} Google DeepMind, \textsf{formal-conjectures}. \url{https://github.com/google-deepmind/formal-conjectures}
+\end{thebibliography}
+
+\appendix
+\section{All 68 challenges}
+Group: Dec = the first 37 (12--14 December: \textit{abc}, ERH and Schanuel families, Vojta and Zilber--Pink, and the
+number-theory and complexity results); R3--R7 = later rounds. Other public check: S = Sutherland, R = Rubinstein,
+CL = bulk runs on October snapshots~\cite{certmachine,libspec}, T = a separate check of the matrix exponent
+(November), -- = none found.
+\begin{center}
+\small
+\begin{longtable}{rllp{5.4cm}l}
+\toprule
+\# & Challenge & Group & Our result & Other check\\
+\midrule
+\endhead
+\input{results_rows.tex}
+\end{longtable}
+\end{center}
+
+\end{document}

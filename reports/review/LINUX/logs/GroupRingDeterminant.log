@@ -1,0 +1,27 @@
+Running as unit: run-u32510.service; invocation ID: d384a6d096fb44d3b2df64a8483b52c5
+Building ComparatorChallenges.GroupRingDeterminant
+[landrun:warn] 2026/12/18 18:57:24 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.GroupRingDeterminant
+warning: ComparatorChallenges/GroupRingDeterminant.lean:52:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 18:57:26 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.GroupRingDeterminant.main, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.GroupRingDeterminant
+Building OAI.Analysis.GroupDeterminants.Main
+[landrun:warn] 2026/12/18 18:57:38 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9078 jobs).
+[landrun:warn] 2026/12/18 18:57:40 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.GroupRingDeterminant.main, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Analysis.GroupDeterminants.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 18:58:23 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 4354895872
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 2min 54.724s
+CPU time consumed: 3min 39.229s
+Memory peak: 512.0K
+Memory swap peak: 0B
+FW: GroupRingDeterminant exit 0 after 174 s

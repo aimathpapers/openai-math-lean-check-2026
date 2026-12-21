@@ -1,0 +1,9 @@
+✔ [10322/10323] Built Check.ErhStatementOnly (3.1s)
+ℹ [10323/10323] Built Check.ErhClosed (3.7s)
+info: Check/ErhClosed.lean:44:0: 'G9Check.mathlib_rh_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check/ErhClosed.lean:45:0: 'G9Check.rh_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check/ErhClosed.lean:46:0: 'G9Check.dedekind_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check/ErhClosed.lean:47:0: 'G9Check.archive_erh_of_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check/ErhClosed.lean:48:0: 'G9Check.explicit_abc_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (10323 jobs).
+G9-H03: lake build Check.ErhStatementOnly Check.ErhClosed -> exit 0 after 9 s

@@ -1,0 +1,32 @@
+modules audited: 2
+declared in these modules: 10 theorems, 4 definitions, 0 opaque, 0 other (inductive types, constructors, recursors, ...)
+AXIOMS DECLARED in these modules: 0
+unsafe constants in these modules: 0
+opaque constants: 0
+modules with separate exported and private parts: 0
+exported constants compared with the full data: 0
+    exported constant missing from full data: 0
+    exported TYPE differs from full type: 0
+    exported VALUE differs from full value (where both present): 0
+distinct outside constants referred to: 76
+    refers to sorryAx: false
+    refers to Lean.ofReduceBool: false
+    refers to Lean.trustCompiler: false
+    refers to Lean.reduceBool: false
+    refers to Lean.reduceNat: false
+    refers to propext: false
+    refers to Classical.choice: false
+    refers to Quot.sound: false
+outside constants not found in Mathlib/Lean environment: 8
+    OAI.HyperedgeComparison.joint_comparison
+    OAI.HyperedgeComparison.Connected
+    OAI.HyperedgeComparison.eventProb_eq_real
+    OAI.HyperedgeComparison.Meets
+    OAI.HyperedgeComparison.Adj
+    OAI.HyperedgeComparison.law
+    OAI.HyperedgeComparison.Hypergraph
+    OAI.HyperedgeComparison.eventProb
+outside constants that LOOK like axioms at the exported level: 0
+defining modules consulted: 23
+OUTSIDE AXIOMS actually referred to (from full module data): 0
+exit 0

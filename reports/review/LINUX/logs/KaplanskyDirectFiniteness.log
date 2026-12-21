@@ -1,0 +1,27 @@
+Running as unit: run-u32493.service; invocation ID: 05c156166a2b443a8639d5160133962f
+Building ComparatorChallenges.KaplanskyDirectFiniteness
+[landrun:warn] 2026/12/18 17:29:14 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.KaplanskyDirectFiniteness
+warning: ComparatorChallenges/KaplanskyDirectFiniteness.lean:12:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 17:29:17 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.KaplanskyCounterexample.main_theorem, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.KaplanskyDirectFiniteness
+Building OAI.RingTheory.DirectFiniteness.Main
+[landrun:warn] 2026/12/18 17:29:19 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9044 jobs).
+[landrun:warn] 2026/12/18 17:29:22 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.KaplanskyCounterexample.main_theorem, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.RingTheory.DirectFiniteness.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 17:29:55 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 3667648512
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 2min 28.363s
+CPU time consumed: 3min 6.818s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: KaplanskyDirectFiniteness exit 0 after 148 s

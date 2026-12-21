@@ -1,0 +1,28 @@
+Running as unit: run-u32513.service; invocation ID: cd476fb47ca54e4093c020ed6724a7b6
+Building ComparatorChallenges.VertexCover
+[landrun:warn] 2026/12/18 19:05:05 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.VertexCover
+warning: ComparatorChallenges/VertexCover.lean:145:8: declaration uses `sorry`
+warning: ComparatorChallenges/VertexCover.lean:148:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 19:05:08 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.VertexCover.explicit_cover_gap, OAI.VertexCover.every_fixed_factor_below_two, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.VertexCover
+Building OAI.Computability.VertexCover.Main
+[landrun:warn] 2026/12/18 19:05:11 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9274 jobs).
+[landrun:warn] 2026/12/18 19:05:13 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.VertexCover.explicit_cover_gap, OAI.VertexCover.every_fixed_factor_below_two, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Computability.VertexCover.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 19:05:32 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 2310201344
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 1min 11.677s
+CPU time consumed: 1min 27.925s
+Memory peak: 276.0K
+Memory swap peak: 0B
+FW: VertexCover exit 0 after 72 s

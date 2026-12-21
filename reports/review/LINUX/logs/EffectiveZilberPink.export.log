@@ -1,0 +1,12 @@
+module: OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems
+targets: Quot Quot.mk Quot.lift Quot.ind OAI.AlgebraicGeometry.ZilberPink.Effective.computable_degree_bound OAI.AlgebraicGeometry.ZilberPink.Effective.computable_optimal_listing propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+/dev/nvme0n1p2  7.3T  1.2T  5.8T  17% /
+Running as unit: run-u32593.service; invocation ID: 74e3fcc0e4ec4728b37955bf2d44f662
+CGROUP-PEAK-BYTES 25486667776
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 2min 50.487s
+CPU time consumed: 2min 35.129s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: export exit 0 after 170 s, 4700412142 bytes

@@ -1,0 +1,28 @@
+Running as unit: run-u32565.service; invocation ID: 3ce93a9b55d747088a398cb673779d60
+Building ComparatorChallenges.FourExponentials
+[landrun:warn] 2026/12/19 00:11:37 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.FourExponentials
+warning: ComparatorChallenges/FourExponentials.lean:39:8: declaration uses `sorry`
+warning: ComparatorChallenges/FourExponentials.lean:48:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 00:11:40 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture, OAI.NumberTheory.Transcendence.Exponential.two_pow_three_pow_transcendental, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.FourExponentials
+Building OAI.NumberTheory.Transcendence.Exponential.FourExponentials
+[landrun:warn] 2026/12/19 00:11:44 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (13730 jobs).
+[landrun:warn] 2026/12/19 00:11:46 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture, OAI.NumberTheory.Transcendence.Exponential.two_pow_three_pow_transcendental, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.Exponential.FourExponentials
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 00:13:03 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 6541205504
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6min 42.329s
+CPU time consumed: 8min 41.610s
+Memory peak: 1012.0K
+Memory swap peak: 0B
+FW: FourExponentials exit 0 after 402 s

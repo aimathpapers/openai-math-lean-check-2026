@@ -1,0 +1,4 @@
+*.aux
+*.xdv
+*.log.tmp
+.DS_Store

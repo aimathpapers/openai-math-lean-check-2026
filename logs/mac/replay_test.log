@@ -1,0 +1,8 @@
+replaying 4 modules, at most 4 at a time
+ok Check.AbcStatementOnly
+ok Check.AbcClosed
+ok OAI.NumberTheory.ABC.Main
+ok OAI.NumberTheory.ABC.FiniteObstruction
+progress: 4 ok, 0 failed, of 4
+REPLAY DONE: 4 ok, 0 failed, of 4
+G9-H08: replay exit 0 after 6 s

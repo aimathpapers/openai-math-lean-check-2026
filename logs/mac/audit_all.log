@@ -1,0 +1,55 @@
+modules audited: 7075
+declared in these modules: 217297 theorems, 76868 definitions, 119 opaque, 15468 other (inductive types, constructors, recursors, ...)
+AXIOMS DECLARED in these modules: 0
+unsafe constants in these modules: 0
+opaque constants: 119
+    _private.OAI.NumberTheory.Transcendence.Shared.Einstein.Normal.0.OAI.NumberTheory.Transcendence.Shared.Einstein.parse   (in OAI.NumberTheory.Transcendence.Shared.Einstein.Normal)
+    _private.OAI.NumberTheory.Transcendence.Shared.Einstein.Normal.0.OAI.NumberTheory.Transcendence.Shared.Einstein.parse.go   (in OAI.NumberTheory.Transcendence.Shared.Einstein.Normal)
+    _private.OAI.NumberTheory.Transcendence.Shared.Einstein.Normal.0.OAI.NumberTheory.Transcendence.Shared.Einstein.decomposeProof   (in OAI.NumberTheory.Transcendence.Shared.Einstein.Normal)
+    _private.OAI.NumberTheory.Transcendence.Shared.Einstein.Normal.0.OAI.NumberTheory.Transcendence.Shared.Einstein.headBeta   (in OAI.NumberTheory.Transcendence.Shared.Einstein.Normal)
+    _private.OAI.NumberTheory.Transcendence.Shared.Einstein.Normal.0.OAI.NumberTheory.Transcendence.Shared.Einstein.decomposeVar   (in OAI.NumberTheory.Transcendence.Shared.Einstein.Normal)
+    _private.OAI.NumberTheory.Transcendence.Shared.Einstein.Normal.0.OAI.NumberTheory.Transcendence.Shared.Einstein.clean   (in OAI.NumberTheory.Transcendence.Shared.Einstein.Normal)
+    OAI.NumberTheory.ABC.Witt.W.setup   (in OAI.NumberTheory.ABC.Witt.Vec)
+    OAI.NumberTheory.Transcendence.Effective.Tactic.ruleExt   (in OAI.NumberTheory.Transcendence.Eff.Attr)
+    _private.OAI.NumberTheory.Transcendence.Arith.Scl.AppKey.0.OAI.NumberTheory.Transcendence.Arith.Scl.AppKey.key.step   (in OAI.NumberTheory.Transcendence.Arith.Scl.AppKey)
+    _private.OAI.NumberTheory.Transcendence.Arith.Scl.AppKey.0.OAI.NumberTheory.Transcendence.Arith.Scl.AppKey.propLike   (in OAI.NumberTheory.Transcendence.Arith.Scl.AppKey)
+    OAI.NumberTheory.Transcendence.Arith.Scl.AppKey.key   (in OAI.NumberTheory.Transcendence.Arith.Scl.AppKey)
+    OAI.NumberTheory.Transcendence.SC.outer.wrapped._@.OAI.NumberTheory.Transcendence.Geo.Simplicial.Tensor.3601962897._hygCtx._hyg.2   (in OAI.NumberTheory.Transcendence.Geo.Simplicial.Tensor)
+    OAI.NumberTheory.Transcendence.SC.outer.wrapped._@.OAI.NumberTheory.Transcendence.Geo.Simplicial.Tensor.3879773031._hygCtx._hyg.2   (in OAI.NumberTheory.Transcendence.Geo.Simplicial.Tensor)
+    OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore.evalBundle   (in OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore)
+    OAI.NumberTheory.Transcendence.Effective.Tactic.IntroPrime.introArgs   (in OAI.NumberTheory.Transcendence.Eff.MoreTools)
+    OAI.NumberTheory.Transcendence.Effective.Tactic.IntroPrime.trailingView   (in OAI.NumberTheory.Transcendence.Eff.MoreTools)
+    OAI.NumberTheory.Transcendence.Effective.Tactic.Rec.buildMeasure   (in OAI.NumberTheory.Transcendence.Eff.Basic)
+    OAI.NumberTheory.Transcendence.Schanuel.Circuit.Script.compileState   (in OAI.NumberTheory.Transcendence.Schanuel.Circuit.Tactic)
+    OAI.NumberTheory.Transcendence.Schanuel.Circuit.Script.readGate.go   (in OAI.NumberTheory.Transcendence.Schanuel.Circuit.Tactic)
+    OAI.NumberTheory.Transcendence.MixedTate.Kalman.wrapped._@.OAI.NumberTheory.Transcendence.MixedTate.Kalman.323256941._hygCtx._hyg.2   (in OAI.NumberTheory.Transcendence.MixedTate.Kalman)
+modules with separate exported and private parts: 6982
+exported constants compared with the full data: 525140
+    exported constant missing from full data: 0
+    exported TYPE differs from full type: 0
+    exported VALUE differs from full value (where both present): 0
+    kind pairing inductive (exported) / inductive (full): 9882
+    kind pairing axiom (exported) / theorem (full): 332510
+    kind pairing definition (exported) / definition (full): 129408
+    kind pairing opaque (exported) / opaque (full): 10
+    kind pairing constructor (exported) / constructor (full): 11148
+    kind pairing theorem (exported) / theorem (full): 29120
+    kind pairing axiom (exported) / definition (full): 3030
+    kind pairing axiom (exported) / opaque (full): 150
+    kind pairing recursor (exported) / recursor (full): 9882
+distinct outside constants referred to: 39264
+    refers to sorryAx: false
+    refers to Lean.ofReduceBool: false
+    refers to Lean.trustCompiler: false
+    refers to Lean.reduceBool: false
+    refers to Lean.reduceNat: false
+    refers to propext: true
+    refers to Classical.choice: true
+    refers to Quot.sound: true
+outside constants not found in Mathlib/Lean environment: 0
+outside constants that LOOK like axioms at the exported level: 3
+defining modules consulted: 3506
+OUTSIDE AXIOMS actually referred to (from full module data): 3
+    Quot.sound   (in Init.Prelude)
+    Classical.choice   (in Init.Prelude)
+    propext   (in Init.Core)

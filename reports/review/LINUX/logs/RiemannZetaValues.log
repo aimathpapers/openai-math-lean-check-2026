@@ -1,0 +1,31 @@
+Running as unit: run-u32559.service; invocation ID: 3ae233fcf2cc4d31988527e2c9e122e6
+Building ComparatorChallenges.RiemannZetaValues
+[landrun:warn] 2026/12/18 23:30:27 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.RiemannZetaValues
+warning: ComparatorChallenges/RiemannZetaValues.lean:37:8: declaration uses `sorry`
+warning: ComparatorChallenges/RiemannZetaValues.lean:43:8: declaration uses `sorry`
+warning: ComparatorChallenges/RiemannZetaValues.lean:49:8: declaration uses `sorry`
+warning: ComparatorChallenges/RiemannZetaValues.lean:55:8: declaration uses `sorry`
+warning: ComparatorChallenges/RiemannZetaValues.lean:64:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 23:30:29 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_seven, OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_nine, OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_eleven, OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd, OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.transcendental_three, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.RiemannZetaValues
+Building OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues
+[landrun:warn] 2026/12/18 23:30:41 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9629 jobs).
+[landrun:warn] 2026/12/18 23:30:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_seven, OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_nine, OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_eleven, OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd, OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.transcendental_three, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 23:32:07 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 7035707392
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6min 46.971s
+CPU time consumed: 8min 46.242s
+Memory peak: 516.0K
+Memory swap peak: 0B
+FW: RiemannZetaValues exit 0 after 407 s

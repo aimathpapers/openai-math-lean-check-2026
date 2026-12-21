@@ -1,0 +1,27 @@
+Running as unit: run-u32492.service; invocation ID: 5fedb5a9e3fa41f29860cf113e3100ae
+Building ComparatorChallenges.ThompsonNonamenability
+[landrun:warn] 2026/12/18 17:28:23 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2132/2132] Replayed ComparatorChallenges.ThompsonNonamenability
+warning: ComparatorChallenges/ThompsonNonamenability.lean:78:8: declaration uses `sorry`
+Build completed successfully (2132 jobs).
+[landrun:warn] 2026/12/18 17:28:24 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.ThompsonNonamenability.thompson_F_nonamenable_composition, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.ThompsonNonamenability
+Building OAI.GroupTheory.Thompson.Main
+[landrun:warn] 2026/12/18 17:28:27 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (3082 jobs).
+[landrun:warn] 2026/12/18 17:28:28 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.ThompsonNonamenability.thompson_F_nonamenable_composition, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.GroupTheory.Thompson.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 17:28:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 1550221312
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 51.374s
+CPU time consumed: 1min 1.204s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: ThompsonNonamenability exit 0 after 52 s

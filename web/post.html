@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="[Author name]" />
+  <title>Checking OpenAI's machine proofs of the abc conjecture</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Checking OpenAI's machine proofs of the abc
+conjecture</h1>
+<p class="author">[Author name]</p>
+<p class="date">2026-12-XX</p>
+</header>
+<p>On 12 December, OpenAI posted about 4.45 million lines of Lean, a
+language for machine-checked proofs. The release claims proofs of the
+abc conjecture, an extended Riemann hypothesis, Schanuel’s conjecture
+and much more. It came with 455 “challenge” files: formal statements
+that a checking tool called Comparator tests the proofs against. It came
+with no build or check results.</p>
+<p>Over the next nine days I built the relevant parts myself and checked
+68 of those challenges, using two independent proof checkers. Others got
+there first, and more thoroughly:</p>
+<ul>
+<li><strong>Andrew Sutherland (MIT)</strong> has published checks of the
+abc, Riemann, Schanuel, Vojta and Zilber–Pink families and more. He used
+six different checkers on machines with 384 GB of memory.</li>
+<li><strong>Michael Rubinstein</strong> checked the extended Riemann
+hypothesis on day one.</li>
+<li><strong>Earlier bulk runs by others</strong> cover most of the
+remaining challenges, on October versions of the repository.</li>
+</ul>
+<p>So this post is mainly a record of a replication, plus the few things
+my check adds. The details are in the note [link to PDF], and every
+script and log is on GitHub [link].</p>
+<h2 id="the-replication">The replication</h2>
+<p><strong>The abc proof checks out.</strong> Two independent checkers,
+Lean’s own kernel and a separate one called nanoda, accept a proof of
+the standard formal statement of abc. That statement was written by
+Google DeepMind’s formal-conjectures project, not by OpenAI. The proof
+uses only the three standard axioms. This matches Sutherland’s
+result.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Result, out of 68 challenges</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Both checkers accept</td>
+<td>66</td>
+</tr>
+<tr>
+<td>Lean accepts; nanoda trips on one theorem (nanoda’s fault, see
+below)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Neither checker finished within my machine’s memory (Sutherland’s
+larger machines did)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Rejected by either checker</td>
+<td><strong>0</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-my-check-adds">What my check adds</h2>
+<ol type="1">
+<li><p><strong>Four challenges nobody else seems to have checked
+publicly</strong> all pass:</p>
+<ul>
+<li>VP ≠ VNP, a major open problem in algebraic complexity;</li>
+<li>a family of Yamabe metrics;</li>
+<li>an Erdős problem on reciprocal sums;</li>
+<li>a second, independent proof that the smooth four-dimensional
+Poincaré conjecture fails.</li>
+</ul></li>
+<li><p><strong>Some statements come from a document nobody has
+seen.</strong> Three of OpenAI’s December statements appear in none of
+the twelve published manuscripts. Their proofs cite an unpublished
+document called “Main”, yet OpenAI’s own notes list them under the
+published papers.</p>
+<ul>
+<li>One of the three, “sharp higher abc”, is abc made uniform over every
+number field. That is much stronger than abc itself.</li>
+<li>Three other statements rest on hypotheses that are never shown to be
+satisfiable. If no object met them, the theorems would be true but
+empty.</li>
+</ul></li>
+<li><p><strong>A bug in nanoda, not in the proof.</strong> When a proof
+says “let x of type T be v”, nanoda forgets T and works out the type
+from v. In one proof that loses information, and nanoda rejects a valid
+step.</p>
+<ul>
+<li>Lean’s own kernel accepts the original term and rejects the version
+with T forgotten, at exactly the same place.</li>
+<li>A pending fix for nanoda removes the cause, but its write-up
+mentions only speed and memory problems. This case shows the cause can
+also produce wrong rejections.</li>
+</ul></li>
+<li><p><strong>One 13-line lemma explains a memory blow-up.</strong> The
+Zilber–Pink proof contains a short lemma that checks in about 4 seconds
+when the checker sees what the compiler saw. When the checker sees every
+definition in full, as Comparator requires, its memory grows by about 9
+GB a minute. That is a concrete example of a performance problem already
+reported to the Lean developers.</p></li>
+<li><p><strong>A re-check of every compiled module.</strong> I
+re-checked all 46,808 compiled modules in a way that finishes, whereas
+whole-library checks of this release have been running out of
+memory.</p></li>
+</ol>
+<h2 id="what-none-of-this-means">What none of this means</h2>
+<p>A machine check settles one question: does this proof prove this
+statement? It does not tell you whether the statement is the one you
+care about, or whether anyone understands the proof. As far as I know,
+no mathematician has yet reviewed the abc, Riemann or Schanuel
+manuscripts.</p>
+<h2 id="how-this-was-done">How this was done</h2>
+<p>The checking was planned and carried out by AI agents, Anthropic’s
+Claude, working under my direction on my own machines. Every number
+above comes from a log in the repository. In the interest of disclosure:
+Anthropic employs Levent Alpöge, who announced competing claims on 7
+December.</p>
+<p><strong>Note:</strong> [PDF link] · <strong>Code and logs:</strong>
+[GitHub link]</p>
+</body>
+</html>

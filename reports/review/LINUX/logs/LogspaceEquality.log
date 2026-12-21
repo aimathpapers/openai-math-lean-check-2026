@@ -1,0 +1,30 @@
+Running as unit: run-u32501.service; invocation ID: 937ae782a9604faf9ecd6e3edbb9b046
+Building ComparatorChallenges.LogspaceEquality
+[landrun:warn] 2026/12/18 17:50:16 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.LogspaceEquality
+warning: ComparatorChallenges/LogspaceEquality.lean:136:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 17:50:19 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.ExactDerandomization.exact_logarithmic_space_derandomization, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.LogspaceEquality
+Building OAI.Computability.Logspace.Equality
+[landrun:warn] 2026/12/18 17:50:22 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (8962 jobs).
+[landrun:warn] 2026/12/18 17:50:24 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.ExactDerandomization.exact_logarithmic_space_derandomization, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Computability.Logspace.Equality
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 17:50:47 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+
+thread 'thread_3' (3999546) has overflowed its stack
+fatal runtime error: stack overflow, aborting
+nanoda kernel rejected the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+uncaught exception: nanoda exited with 134
+CGROUP-PEAK-BYTES 3673935872
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 2min 14.987s
+CPU time consumed: 2min 45.755s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: LogspaceEquality exit 1 after 135 s

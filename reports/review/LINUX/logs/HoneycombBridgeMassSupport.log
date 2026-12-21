@@ -1,0 +1,27 @@
+Running as unit: run-u32516.service; invocation ID: 95924229778e4306a9af52f2b6e78ab5
+Building ComparatorChallenges.HoneycombBridgeMassSupport
+[landrun:warn] 2026/12/18 19:12:33 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.HoneycombBridgeMassSupport
+warning: ComparatorChallenges/HoneycombBridgeMassSupport.lean:72:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 19:12:35 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.CriticalHoneycomb.finiteBridgeMassEstimate, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.HoneycombBridgeMassSupport
+Building OAI.Combinatorics.HoneycombChords.BridgeMass
+[landrun:warn] 2026/12/18 19:12:40 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9021 jobs).
+[landrun:warn] 2026/12/18 19:12:42 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.CriticalHoneycomb.finiteBridgeMassEstimate, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Combinatorics.HoneycombChords.BridgeMass
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 19:13:56 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 6792232960
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 5min 23.434s
+CPU time consumed: 6min 50.633s
+Memory peak: 500.0K
+Memory swap peak: 0B
+FW: HoneycombBridgeMassSupport exit 0 after 323 s

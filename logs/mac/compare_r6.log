@@ -1,0 +1,102 @@
+=== HoneycombBridgeMassSupport
+challenge module ComparatorChallenges.HoneycombBridgeMassSupport: 38 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.CriticalHoneycomb.finiteBridgeMassEstimate
+    solution side: theorem in OAI.Combinatorics.HoneycombChords.BridgeMass; statement identical to challenge: true
+constants reached from the statements: 13 declared by the challenge (each compared), 81 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== BenjaminiSchramm
+challenge module ComparatorChallenges.BenjaminiSchramm: 54 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Percolation.BenjaminiSchramm.full_main
+    solution side: theorem in OAI.Probability.BenjaminiSchramm.Main; statement identical to challenge: true
+theorem OAI.Percolation.BenjaminiSchramm.cayley_main
+    solution side: theorem in OAI.Probability.BenjaminiSchramm.CayleyTheorem; statement identical to challenge: true
+theorem OAI.Percolation.BenjaminiSchramm.critical_laws
+    solution side: theorem in OAI.Probability.BenjaminiSchramm.Main; statement identical to challenge: true
+constants reached from the statements: 51 declared by the challenge (each compared), 255 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== CayleyPercolation
+challenge module ComparatorChallenges.CayleyPercolation: 22 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Percolation.arbitrary_cayley
+    solution side: theorem in OAI.Probability.UnimodularPercolation.Cayley.Nonuniqueness; statement identical to challenge: true
+constants reached from the statements: 21 declared by the challenge (each compared), 194 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== YamabeFamily
+challenge module ComparatorChallenges.YamabeFamily: 31 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Yamabe.family
+    solution side: theorem in OAI.Yamabe.Family; statement identical to challenge: true
+constants reached from the statements: 30 declared by the challenge (each compared), 218 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== KaplanskyFinitelyPresented
+challenge module ComparatorChallenges.KaplanskyFinitelyPresented: 1 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.KaplanskyCounterexample.finitelyPresented_counterexample
+    solution side: theorem in OAI.RingTheory.DirectFiniteness.FinitelyPresented; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 38 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== OddKaplansky
+challenge module ComparatorChallenges.OddKaplansky: 5 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.OddKaplansky.main_theorem
+    solution side: theorem in OAI.Algebra.OddKaplansky.Main; statement identical to challenge: true
+constants reached from the statements: 4 declared by the challenge (each compared), 60 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== GroupRingDeterminant
+challenge module ComparatorChallenges.GroupRingDeterminant: 15 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.GroupRingDeterminant.main
+    solution side: theorem in OAI.Analysis.GroupDeterminants.Main; statement identical to challenge: true
+constants reached from the statements: 14 declared by the challenge (each compared), 215 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== ListHadwiger
+challenge module ComparatorChallenges.ListHadwiger: 7 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.LinearListHadwiger.main_theorem
+    solution side: theorem in OAI.Combinatorics.ListHadwiger.Main; statement identical to challenge: true
+constants reached from the statements: 6 declared by the challenge (each compared), 38 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== OptimalMaxCut
+challenge module ComparatorChallenges.OptimalMaxCut: 151 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.OptimalMaxCut.main
+    solution side: theorem in OAI.Computability.MaxCut.Main; statement identical to challenge: true
+constants reached from the statements: 55 declared by the challenge (each compared), 134 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== VertexCover
+challenge module ComparatorChallenges.VertexCover: 173 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.VertexCover.explicit_cover_gap
+    solution side: theorem in OAI.Computability.VertexCover.Main; statement identical to challenge: true
+theorem OAI.VertexCover.every_fixed_factor_below_two
+    solution side: theorem in OAI.Computability.VertexCover.Main; statement identical to challenge: true
+constants reached from the statements: 57 declared by the challenge (each compared), 143 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== MinUncut
+challenge module ComparatorChallenges.MinUncut: 114 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.MinUncut.main
+    solution side: theorem in OAI.Computability.MinUncut.Main; statement identical to challenge: true
+constants reached from the statements: 36 declared by the challenge (each compared), 88 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== DirectedFeedback
+challenge module ComparatorChallenges.DirectedFeedback: 90 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.DirectedFeedback.main
+    solution side: theorem in OAI.Computability.DirectedFeedback.Main; statement identical to challenge: true
+constants reached from the statements: 27 declared by the challenge (each compared), 76 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0

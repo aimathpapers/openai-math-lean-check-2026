@@ -1,0 +1,21 @@
+2026-12-19 01:19:47 PeriodicGroup [bigstack] | FW: PeriodicGroup exit 0 after 120 s | Your solution is okay! | nanoda kernel accepts the solution; | Lean default kernel accepts the solution |  | peak 3.7 GB
+2026-12-19 01:22:15 LogspaceEquality [bigstack] | FW: LogspaceEquality exit 0 after 148 s | Your solution is okay! | nanoda kernel accepts the solution; | Lean default kernel accepts the solution |  | peak 4.7 GB
+2026-12-19 01:46:43 SubexponentialSAT [bigstack] | FW: SubexponentialSAT exit 0 after 1468 s | Your solution is okay! | nanoda kernel accepts the solution; | Lean default kernel accepts the solution |  | peak 26.6 GB
+2026-12-19 01:46:48 comparator_pi build exit 0 : ✔ [15/15] Built comparator:exe (485ms) Build completed successfully (15 jobs). 
+2026-12-19 01:56:39 TruncatedVojta [variant] | FW: TruncatedVojta exit 0 after 591 s | Your solution is okay! | nanoda kernel accepts the solution; | Lean default kernel accepts the solution |  | peak 9.4 GB
+2026-12-19 02:05:20 UnboundedVojta [variant] | FW: UnboundedVojta exit 0 after 520 s | Your solution is okay! | nanoda kernel accepts the solution; | Lean default kernel accepts the solution |  | peak 8.1 GB
+2026-12-19 02:14:03 EffectiveVojta [variant] | FW: EffectiveVojta exit 0 after 523 s | Your solution is okay! | nanoda kernel accepts the solution; | Lean default kernel accepts the solution |  | peak 8.5 GB
+2026-12-19 02:27:50 EffectiveZilberPink [variant] | FW: EffectiveZilberPink exit 1 after 827 s |  | Finished with result: oom-kill; |  |  | peak 
+2026-12-19 02:32:15 MinimalFourTermException [variant] | FW: MinimalFourTermException exit 0 after 265 s | Your solution is okay! | nanoda kernel accepts the solution; | Lean default kernel accepts the solution |  | peak 14.2 GB
+2026-12-19 06:32:15 SmoothPoincareClearing [1thread] | FW: SmoothPoincareClearing exit 1 after 14400 s |  | Finished with result: timeout; |  |  | peak 
+2026-12-19 14:43:25 SmoothPoincareClearing [diag] | FW: SmoothPoincareClearing exit 143 after 12050 s |  | NANODA-DIAG def_eq failed while checking _private.OAI.Geometry.ExoticSphere.SlotAction.BaseChange.0.OAI.Geometry.ExoticSphere.SlotAction.PolynomialAction.baseChange_fixed; |  |  | peak 38.6 GB
+2026-12-19 15:12:30 EffectiveZilberPink [variant+diag] | FW: EffectiveZilberPink exit 1 after 1745 s |  | Finished with result: oom-kill; |  |  | peak 
+2026-12-19 15:13:29 round 3 starting
+2026-12-19 15:13:45 baseChange export | FW: export exit 0 after 16 s, 361103142 bytes, 6844884 lines
+2026-12-19 15:13:48 baseChange_fixed alone [diag2] | FW: nanoda_diag2 exit 101 after 3 s | NANODA-DIAG site: application: binder type vs argument type | 
+2026-12-19 23:12:23 SmoothPoincareClearing [lean-only] | FW: SmoothPoincareClearing exit 0 after 28715 s | Your solution is okay! |  | Lean default kernel accepts the solution |  | peak 34.6 GB
+2026-12-19 23:13:04 round 4 starting
+2026-12-19 23:25:30 EffectiveZilberPink [variant, lean-only] | FW: EffectiveZilberPink exit 1 after 746 s |  |  |  |  | Finished with result: oom-kill | peak 
+2026-12-19 23:54:28 EffectiveZilberPink [nanoda standalone] | FW: nanoda_diag2 exit 1 after 1568 s | FW: export exit 0 after 170 s, 4700412142 bytes |  |  | 0 skipped |  | Finished with result: oom-kill | peak 
+2026-12-20 07:57:45 SmoothPoincareClearing [nanoda standalone, skip PolynomialAction.baseChange_fixed] | FW: nanoda_diag2 exit 0 after 28843 s | FW: export exit 0 after 154 s, 4755187505 bytes |  | NANODA-DIAG progress 370661/370661 done at 28794 s; skipped 1 | 1 skipped | NANODA-DIAG skipped, not checked: _private.OAI.Geometry.ExoticSphere.SlotAction.BaseChange.0.OAI.Geometry.Exotic | Finished with result: success | peak 54.0 GB
+2026-12-21 12:07:09 EffectiveZilberPink [nanoda trace from 290000, 56G] | FW: nanoda_diag3 exit 1 after 1572 s | last start: NANODA-DIAG start 295251 OAI.NumberTheory.Transcendence.IteratedPeriods.CohomologyFiber.field at 961 s rss 4.7 GB | slow: 0 | Finished with result: oom-kill

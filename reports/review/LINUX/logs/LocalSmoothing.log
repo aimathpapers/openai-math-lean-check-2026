@@ -1,0 +1,32 @@
+Running as unit: run-u32519.service; invocation ID: 72f18c4570a34d5294161b767ddc4dac
+Building ComparatorChallenges.LocalSmoothing
+[landrun:warn] 2026/12/18 20:21:30 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.LocalSmoothing
+warning: ComparatorChallenges/LocalSmoothing.lean:84:8: declaration uses `sorry`
+warning: ComparatorChallenges/LocalSmoothing.lean:99:8: declaration uses `sorry`
+warning: ComparatorChallenges/LocalSmoothing.lean:109:8: declaration uses `sorry`
+warning: ComparatorChallenges/LocalSmoothing.lean:120:8: declaration uses `sorry`
+warning: ComparatorChallenges/LocalSmoothing.lean:129:8: declaration uses `sorry`
+warning: ComparatorChallenges/LocalSmoothing.lean:134:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 20:21:32 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Analysis.Fourier.LocalSmoothing.Comparator.euclidean_local_smoothing, OAI.Analysis.Fourier.LocalSmoothing.Comparator.bochner_riesz, OAI.Analysis.Fourier.LocalSmoothing.Comparator.spherical_restriction, OAI.Analysis.Fourier.LocalSmoothing.Comparator.kakeya_maximal, OAI.Analysis.Fourier.LocalSmoothing.Comparator.kakeya, OAI.Analysis.Fourier.LocalSmoothing.Comparator.stein_square, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.LocalSmoothing
+Building OAI.Analysis.Fourier.LocalSmoothing.Comparator
+[landrun:warn] 2026/12/18 20:21:40 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (11184 jobs).
+[landrun:warn] 2026/12/18 20:21:42 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Analysis.Fourier.LocalSmoothing.Comparator.euclidean_local_smoothing, OAI.Analysis.Fourier.LocalSmoothing.Comparator.bochner_riesz, OAI.Analysis.Fourier.LocalSmoothing.Comparator.spherical_restriction, OAI.Analysis.Fourier.LocalSmoothing.Comparator.kakeya_maximal, OAI.Analysis.Fourier.LocalSmoothing.Comparator.kakeya, OAI.Analysis.Fourier.LocalSmoothing.Comparator.stein_square, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Analysis.Fourier.LocalSmoothing.Comparator
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 20:22:49 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 15629864960
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 33min 34.956s
+CPU time consumed: 49min 23.654s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: LocalSmoothing exit 0 after 2015 s

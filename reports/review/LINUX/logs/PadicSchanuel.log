@@ -1,0 +1,28 @@
+Running as unit: run-u32572.service; invocation ID: 92d3eb9f3d154ed986ecbbb0212c9474
+Building ComparatorChallenges.PadicSchanuel
+[landrun:warn] 2026/12/19 00:58:50 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.PadicSchanuel
+warning: ComparatorChallenges/PadicSchanuel.lean:29:8: declaration uses `sorry`
+warning: ComparatorChallenges/PadicSchanuel.lean:35:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 00:58:52 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.PadicSchanuel.trdeg_ge_rationalRank, OAI.NumberTheory.Transcendence.PadicSchanuel.finrank_span_discrepancy, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.PadicSchanuel
+Building OAI.NumberTheory.Transcendence.PadicSchanuel.Theorem
+[landrun:warn] 2026/12/19 00:59:00 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (15228 jobs).
+[landrun:warn] 2026/12/19 00:59:02 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.PadicSchanuel.trdeg_ge_rationalRank, OAI.NumberTheory.Transcendence.PadicSchanuel.finrank_span_discrepancy, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.PadicSchanuel.Theorem
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 01:00:48 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 9309073408
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 9min 11.132s
+CPU time consumed: 11min 42.148s
+Memory peak: 512.0K
+Memory swap peak: 0B
+FW: PadicSchanuel exit 0 after 551 s

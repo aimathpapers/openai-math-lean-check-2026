@@ -1,0 +1,29 @@
+Running as unit: run-u32526.service; invocation ID: b4c815af150040309d71be2f82eec6a0
+Building ComparatorChallenges.JointDickman
+[landrun:warn] 2026/12/18 21:39:34 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.JointDickman
+warning: ComparatorChallenges/JointDickman.lean:44:8: declaration uses `sorry`
+warning: ComparatorChallenges/JointDickman.lean:52:8: declaration uses `sorry`
+warning: ComparatorChallenges/JointDickman.lean:58:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 21:39:36 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.JointDickmanPaper.joint_law, OAI.JointDickmanPaper.increasing_order, OAI.JointDickmanPaper.decreasing_order, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.JointDickman
+Building OAI.NumberTheory.JointDickman.PaperMain
+[landrun:warn] 2026/12/18 21:39:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (10759 jobs).
+[landrun:warn] 2026/12/18 21:39:45 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.JointDickmanPaper.joint_law, OAI.JointDickmanPaper.increasing_order, OAI.JointDickmanPaper.decreasing_order, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.JointDickman.PaperMain
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 21:40:39 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 5595484160
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 3min 21.364s
+CPU time consumed: 4min 13.263s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: JointDickman exit 0 after 202 s

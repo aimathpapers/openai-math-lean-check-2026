@@ -1,0 +1,74 @@
+Running as unit: run-u32591.service; invocation ID: cd79dfdf47844ddb9a0a7ff7908aac8e
+CONST _private.OAI.Geometry.ExoticSphere.SlotAction.BaseChange.0.OAI.Geometry.ExoticSphere.SlotAction.PolynomialAction.baseChange_fixed (theorem: true)
+let-expressions in the stored value: 3
+LET t' (nonDep := false)
+  declared type : OAI.CategoryTheory.DG.DGLocalization.FunctorOverHom A C
+  value's type  : OAI.CategoryTheory.DG.DGLocalization.FunctorOver (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory A)
+  (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory C) t.obj
+  value         : OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of t
+LET i' (nonDep := false)
+  declared type : OAI.CategoryTheory.DG.DGLocalization.FunctorOverHom B D
+  value's type  : OAI.CategoryTheory.DG.DGLocalization.FunctorOver (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory B)
+  (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory D) i.obj
+  value         : OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of i
+LET j' (nonDep := false)
+  declared type : OAI.CategoryTheory.DG.DGLocalization.FunctorOverHom C D
+  value's type  : OAI.CategoryTheory.DG.DGLocalization.FunctorOver (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory C)
+  (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory D) j.obj
+  value         : OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of j
+BODY (head): @And.intro, 4 args
+type of s.obj : (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory A).Obj →
+  (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory B).Obj
+type of j.obj : (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory C).Obj →
+  (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory D).Obj
+object type, fully unfolded : PUnit.{1}
+KERNEL isDefEq  s.obj  =?= j.obj        : false
+KERNEL isDefEq  s.obj  =?= fun i => i   : true
+KERNEL isDefEq  j.obj  =?= fun i => i   : true
+KERNEL isDefEq  types of s.obj, j.obj   : true
+KERNEL stored proof term: accepted (27 ms)
+let-expressions after substitution: 0
+KERNEL same term with lets substituted: REJECTED (7 ms): (kernel) application type mismatch
+  @OAI.Geometry.ExoticSphere.SlotAction.PolynomialAction.Compare.fst P Unit Unit A C B D s
+    (OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of t) (OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of i)
+    (OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of j)
+argument has type
+  OAI.CategoryTheory.DG.DGLocalization.FunctorOver (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory C)
+    (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory D) j.obj
+but function has type
+  ∀
+    {j :
+      OAI.CategoryTheory.DG.DGLocalization.FunctorOver
+        (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory C)
+        (OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.toCategory D) s.obj}
+    {T : OAI.Geometry.ExoticSphere.SlotAction.PolynomialAction P A}
+    {U : OAI.Geometry.ExoticSphere.SlotAction.PolynomialAction P B} [OAI.CategoryTheory.DG.HasOreLocalization]
+    {S : Set (OAI.CategoryTheory.BigradedDG.Morita.PolynomialRing P)},
+    CategoryTheory.CategoryStruct.comp s (OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of i).map =
+        CategoryTheory.CategoryStruct.comp (OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of t).map j.map →
+      T.PreservedBy U (OAI.CategoryTheory.BigradedDG.Morita.toQuasiFunctor s) →
+        OAI.CategoryTheory.BigradedDG.Morita.IsLocalization (T.denominatorImage S)
+            (OAI.CategoryTheory.BigradedDG.Morita.toQuasiFunctor
+              (OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of t).map) →
+          OAI.CategoryTheory.BigradedDG.Morita.IsLocalization (U.denominatorImage S)
+              (OAI.CategoryTheory.BigradedDG.Morita.toQuasiFunctor
+                (OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of i).map) →
+            ∀
+              (d :
+                OAI.CategoryTheory.BigradedDG.Morita.BalancedPairing
+                  ((OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.diagonal C).resR
+                    (OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of t).map)
+                  (OAI.CategoryTheory.BigradedDG.Morita.toQuasiFunctor s).bimodule
+                  ((OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.diagonal D).res j.map
+                    (OAI.CategoryTheory.DG.DGLocalization.FunctorOver.of i).map)),
+              (∀ (a b : Unit)
+                  (x :
+                    (((OAI.CategoryTheory.BigradedDG.Morita.IndexedCategory.diagonal C).resR
+                            (OAI.CategoryTheory.DG.DGL
+CGROUP-PEAK-BYTES 578654208
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 2.347s
+CPU time consumed: 2.436s
+Memory peak: 256.0K
+Memory swap peak: 0B

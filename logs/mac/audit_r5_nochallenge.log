@@ -1,0 +1,54 @@
+modules audited: 3671
+declared in these modules: 209975 theorems, 114730 definitions, 29 opaque, 21597 other (inductive types, constructors, recursors, ...)
+AXIOMS DECLARED in these modules: 0
+unsafe constants in these modules: 0
+opaque constants: 29
+    OAI.Geometry.ExoticSphere.Charge.Localization.sealedCollars   (in OAI.Geometry.ExoticSphere.Charge.Localization)
+    OAI.CategoryTheory.GroupoidCoefficients.Shuffle.wrapped._@.OAI.CategoryTheory.GroupoidCoefficients.ShuffleCharacters.482924726._hygCtx._hyg.2   (in OAI.CategoryTheory.GroupoidCoefficients.ShuffleCharacters)
+    _private.OAI.CategoryTheory.DG.SegalKernel.DerivedComposition.0.OAI.CategoryTheory.DG.SegalKernel.PointwiseResolution.canonical   (in OAI.CategoryTheory.DG.SegalKernel.DerivedComposition)
+    OAI.Geometry.ExoticSphere.Annulus.ParallelCores.FramedConfigurations.OrderedReadout.comparisonToSorted   (in OAI.Geometry.ExoticSphere.Annulus.FramedConfigurations)
+    _private.OAI.Geometry.ExoticSphere.Annulus.FramedConfigurations.0.OAI.Geometry.ExoticSphere.Annulus.ParallelCores.FramedConfigurations.OrderedReadout.chosenReadout   (in OAI.Geometry.ExoticSphere.Annulus.FramedConfigurations)
+    OAI.Geometry.ExoticSphere.Sweep.Stack.chosenTerm   (in OAI.Geometry.ExoticSphere.Sweep.Stacking)
+    OAI.CategoryTheory.DG.PointRewrite.Spine.firstHints   (in OAI.CategoryTheory.DG.PointRewrite)
+    OAI.CategoryTheory.DG.PointRewrite.proveEvenLinear   (in OAI.CategoryTheory.DG.PointRewrite)
+    OAI.CategoryTheory.DG.PointRewrite.Spine.norm   (in OAI.CategoryTheory.DG.PointRewrite)
+    OAI.CategoryTheory.DG.PointRewrite.gather   (in OAI.CategoryTheory.DG.PointRewrite)
+    OAI.CategoryTheory.DG.PointRewrite.norm   (in OAI.CategoryTheory.DG.PointRewrite)
+    OAI.CategoryTheory.DG.PointRewrite.Spine.proveEvenLinear   (in OAI.CategoryTheory.DG.PointRewrite)
+    OAI.CategoryTheory.DG.PointRewrite.head   (in OAI.CategoryTheory.DG.PointRewrite)
+    OAI.CategoryTheory.DG.PointRewrite.proveEvenLinear.direct   (in OAI.CategoryTheory.DG.PointRewrite)
+    OAI.CategoryTheory.DG.PointRewrite.Spine.proveEvenLinear.direct   (in OAI.CategoryTheory.DG.PointRewrite)
+    _private.OAI.Geometry.Skein.Collar.CohomologyComparison.0.OAI.Geometry.Skein.Collar.ComparisonSpan.transferHomology_hidden   (in OAI.Geometry.Skein.Collar.CohomologyComparison)
+    _private.OAI.Geometry.Skein.TangleMovie.RegularEndTransfer.0.OAI.Geometry.Skein.TangleMovie.RegularEndTransfer.replaceConstants   (in OAI.Geometry.Skein.TangleMovie.RegularEndTransfer)
+    OAI.Geometry.Skein.TangleMovie.RegularEndTransfer.substitutions   (in OAI.Geometry.Skein.TangleMovie.RegularEndTransfer)
+    OAI.CategoryTheory.GroupoidCoefficients.CoefficientModule.canonicalWitness   (in OAI.CategoryTheory.GroupoidCoefficients.CanonicalSystem)
+    OAI.Geometry.ExoticSphere.Charge.Sewing.sealedSewing   (in OAI.Geometry.ExoticSphere.Charge.Sewing)
+modules with separate exported and private parts: 3
+exported constants compared with the full data: 912
+    exported constant missing from full data: 0
+    exported TYPE differs from full type: 0
+    exported VALUE differs from full value (where both present): 0
+    kind pairing inductive (exported) / inductive (full): 30
+    kind pairing axiom (exported) / theorem (full): 486
+    kind pairing definition (exported) / definition (full): 330
+    kind pairing constructor (exported) / constructor (full): 30
+    kind pairing theorem (exported) / theorem (full): 6
+    kind pairing recursor (exported) / recursor (full): 30
+distinct outside constants referred to: 19782
+    refers to sorryAx: false
+    refers to Lean.ofReduceBool: false
+    refers to Lean.trustCompiler: false
+    refers to Lean.reduceBool: false
+    refers to Lean.reduceNat: false
+    refers to propext: true
+    refers to Classical.choice: true
+    refers to Quot.sound: true
+outside constants not found in Mathlib/Lean environment: 0
+outside constants that LOOK like axioms at the exported level: 3
+defining modules consulted: 1923
+OUTSIDE AXIOMS actually referred to (from full module data): 3
+    Quot.sound   (in Init.Prelude)
+    Classical.choice   (in Init.Prelude)
+    propext   (in Init.Core)
+env -i HOME="$B/.home" PATH="$T/bin:/usr/bin:/bin" LANG=en_US.UTF-8  -f   env  35.92s user 116.69s system 91% cpu 2:46.46 total
+exit 0

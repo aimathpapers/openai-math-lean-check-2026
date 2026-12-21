@@ -1,0 +1,28 @@
+Running as unit: run-u32562.service; invocation ID: daae0ea538cd42cab96588ab6e9ba123
+Building ComparatorChallenges.PiPolynomialApproximation
+[landrun:warn] 2026/12/18 23:50:36 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.PiPolynomialApproximation
+warning: ComparatorChallenges/PiPolynomialApproximation.lean:13:8: declaration uses `sorry`
+warning: ComparatorChallenges/PiPolynomialApproximation.lean:23:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 23:50:39 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation.polynomial_approximation, OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation.simultaneous_approximation, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.PiPolynomialApproximation
+Building OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation
+[landrun:warn] 2026/12/18 23:50:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9874 jobs).
+[landrun:warn] 2026/12/18 23:50:45 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation.polynomial_approximation, OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation.simultaneous_approximation, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 23:52:02 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 6645415936
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6min 40.316s
+CPU time consumed: 8min 36.901s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: PiPolynomialApproximation exit 0 after 400 s

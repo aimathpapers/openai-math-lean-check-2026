@@ -1,0 +1,29 @@
+Running as unit: run-u32548.service; invocation ID: 1fdf417f2eb8400ab3de39f0f42b971a
+Building ComparatorChallenges.HoffmanBasis
+[landrun:warn] 2026/12/18 23:15:44 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.HoffmanBasis
+warning: ComparatorChallenges/HoffmanBasis.lean:56:8: declaration uses `sorry`
+warning: ComparatorChallenges/HoffmanBasis.lean:62:8: declaration uses `sorry`
+warning: ComparatorChallenges/HoffmanBasis.lean:65:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 23:15:46 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.MixedTate.Hoffman.algebraicIndependent_pi_oddZeta, OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_rat, OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_alg, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.HoffmanBasis
+Building OAI.NumberTheory.Transcendence.MixedTate.HoffmanBasis
+[landrun:warn] 2026/12/18 23:15:59 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (5368 jobs).
+[landrun:warn] 2026/12/18 23:16:00 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.MixedTate.Hoffman.algebraicIndependent_pi_oddZeta, OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_rat, OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_alg, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.MixedTate.HoffmanBasis
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 23:17:22 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 7082315776
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6min 44.653s
+CPU time consumed: 8min 40.668s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: HoffmanBasis exit 0 after 405 s

@@ -1,0 +1,27 @@
+Running as unit: run-u32496.service; invocation ID: 84784d8ff1f64708aef95d47fac8b30d
+Building ComparatorChallenges.SidorenkoCounterexample
+[landrun:warn] 2026/12/18 17:34:37 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.SidorenkoCounterexample
+warning: ComparatorChallenges/SidorenkoCounterexample.lean:41:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 17:34:40 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.SidorenkoCounterexample.main, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.SidorenkoCounterexample
+Building OAI.Combinatorics.Sidorenko.RandomHost
+[landrun:warn] 2026/12/18 17:34:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (8958 jobs).
+[landrun:warn] 2026/12/18 17:34:45 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.SidorenkoCounterexample.main, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Combinatorics.Sidorenko.RandomHost
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 17:35:09 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 2755186688
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 4min 31.201s
+CPU time consumed: 5min 44.286s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: SidorenkoCounterexample exit 0 after 271 s

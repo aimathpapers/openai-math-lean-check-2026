@@ -1,0 +1,29 @@
+Running as unit: run-u32489.service; invocation ID: 40a173bfeade4ad7b576da94992e51c8
+Building ComparatorChallenges.ClassicalABC
+[landrun:warn] 2026/12/18 17:22:01 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.ClassicalABC
+warning: ComparatorChallenges/ClassicalABC.lean:46:8: declaration uses `sorry`
+warning: ComparatorChallenges/ClassicalABC.lean:55:8: declaration uses `sorry`
+warning: ComparatorChallenges/ClassicalABC.lean:64:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 17:22:03 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.ABC.abc, OAI.NumberTheory.ABC.abc.variants.lt_constant_mul, OAI.NumberTheory.ABC.abc.variants.quality, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.ClassicalABC
+Building OAI.NumberTheory.ABC.Main
+[landrun:warn] 2026/12/18 17:22:08 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (4573 jobs).
+[landrun:warn] 2026/12/18 17:22:09 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.ABC.abc, OAI.NumberTheory.ABC.abc.variants.lt_constant_mul, OAI.NumberTheory.ABC.abc.variants.quality, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.ABC.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 17:22:56 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 4455530496
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 3min 22.063s
+CPU time consumed: 4min 15.570s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: ClassicalABC exit 0 after 202 s

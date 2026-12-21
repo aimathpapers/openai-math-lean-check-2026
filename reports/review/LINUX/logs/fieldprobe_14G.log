@@ -1,0 +1,8 @@
+Running as unit: run-u32599.service; invocation ID: bafea8d3287f41e69cc7941f36409baa
+Finished with result: oom-kill
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 1min 26.719s
+CPU time consumed: 1min 25.410s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: fieldprobe exit 1 after 87 s

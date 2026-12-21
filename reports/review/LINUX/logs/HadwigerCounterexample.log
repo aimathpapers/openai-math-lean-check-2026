@@ -1,0 +1,28 @@
+Running as unit: run-u32495.service; invocation ID: 01fd64eb6a7847ee9d5aef345025f8f1
+Building ComparatorChallenges.HadwigerCounterexample
+[landrun:warn] 2026/12/18 17:33:37 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.HadwigerCounterexample
+warning: ComparatorChallenges/HadwigerCounterexample.lean:38:8: declaration uses `sorry`
+warning: ComparatorChallenges/HadwigerCounterexample.lean:49:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 17:33:39 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.HadwigerCounterexample.exists_counterexamples, OAI.HadwigerCounterexample.not_hadwiger_conjecture, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.HadwigerCounterexample
+Building OAI.Combinatorics.HadwigerCounterexample.Main
+[landrun:warn] 2026/12/18 17:33:42 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9211 jobs).
+[landrun:warn] 2026/12/18 17:33:44 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.HadwigerCounterexample.exists_counterexamples, OAI.HadwigerCounterexample.not_hadwiger_conjecture, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Combinatorics.HadwigerCounterexample.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 17:34:01 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 1796169728
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 1min 440ms
+CPU time consumed: 1min 13.679s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: HadwigerCounterexample exit 0 after 61 s

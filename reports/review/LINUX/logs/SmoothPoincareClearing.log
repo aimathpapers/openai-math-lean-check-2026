@@ -1,0 +1,22 @@
+Running as unit: run-u32504.service; invocation ID: 5306a9bb4626494b88e749de359ac82d
+Building ComparatorChallenges.SmoothPoincareClearing
+[landrun:warn] 2026/12/18 18:07:01 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.SmoothPoincareClearing
+warning: ComparatorChallenges/SmoothPoincareClearing.lean:42:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 18:07:04 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.SmoothPoincareClearing
+Building OAI.Geometry.SmoothPoincareClearing
+[landrun:warn] 2026/12/18 18:07:11 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (8048 jobs).
+[landrun:warn] 2026/12/18 18:07:13 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Geometry.SmoothPoincareClearing
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 18:11:27 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Finished with result: oom-kill
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 28min 21.961s
+CPU time consumed: 1h 37min 38.213s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: SmoothPoincareClearing exit 1 after 1702 s

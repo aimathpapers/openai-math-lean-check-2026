@@ -1,0 +1,16 @@
+=== SmoothPoincareClearing
+challenge module ComparatorChallenges.SmoothPoincareClearing: 7 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false
+    solution side: theorem in OAI.Geometry.SmoothPoincareClearing; statement identical to challenge: true
+constants reached from the statements: 1 declared by the challenge (each compared), 69 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== CriticalZ3
+challenge module ComparatorChallenges.CriticalZ3: 21 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.CriticalZ3.critical_no_infinite
+    solution side: theorem in OAI.Probability.CriticalZ3.Main; statement identical to challenge: true
+constants reached from the statements: 20 declared by the challenge (each compared), 64 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0

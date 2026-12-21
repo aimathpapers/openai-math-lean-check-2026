@@ -1,0 +1,23 @@
+Running as unit: run-u32537.service; invocation ID: f0102f30401048cbad0b8fe12ce10d49
+Building ComparatorChallenges.EffectiveZilberPink
+[landrun:warn] 2026/12/18 23:11:26 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.EffectiveZilberPink
+warning: ComparatorChallenges/EffectiveZilberPink.lean:996:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveZilberPink.lean:1008:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 23:11:28 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_degree_bound, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_optimal_listing, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.EffectiveZilberPink
+Building OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems
+[landrun:warn] 2026/12/18 23:11:37 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (22731 jobs).
+[landrun:warn] 2026/12/18 23:11:42 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_degree_bound, OAI.AlgebraicGeometry.ZilberPink.Effective.computable_optimal_listing, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems
+uncaught exception: Const does not match between challenge and target 'OAI.NumberTheory.Transcendence.Effective.mkAlgComplex._proof_1'
+CGROUP-PEAK-BYTES 25223901184
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 4min 17.852s
+CPU time consumed: 4min 17.686s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: EffectiveZilberPink exit 1 after 258 s

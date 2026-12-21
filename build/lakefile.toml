@@ -1,0 +1,71 @@
+# Own build configuration (written by the checking session, not taken from the repository under test).
+# Only upstream Mathlib is required: the import closures of the abc and ERH proofs use nothing else.
+name = "oaicheck"
+defaultTargets = []
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "OAI"
+
+[[lean_lib]]
+name = "ComparatorChallenges"
+
+[[lean_lib]]
+name = "Check"
+
+# Added 2026-12-13 for the SiegelZeros check: the 12 files that the repository's
+# patches/PrimeNumberTheoremAnd-lean4341.patch creates under PrimeNumberTheoremAnd/SiegelZeros/,
+# extracted as text with scripts/gen9/G9-H12_extract_patch_files.py. They import only Mathlib and
+# one another; upstream PrimeNumberTheoremAnd is not needed.
+[[lean_lib]]
+name = "PrimeNumberTheoremAnd"
+
+# Added 2026-12-13 for the quasi-Riemann-hypothesis (7/8) check: upstream rellich-kondrachov at
+# 70f85d4 and upstream PrimeNumberTheoremAnd at c39a751 (tarballs in ../deps/), with the repository's
+# patches applied as text. The 7/8 closure uses PrimeNumberTheoremAnd/{Wiener,Fourier,
+# SmoothExistence,Sobolev}.lean and 15 RellichKondrachov files; all import only Mathlib.
+[[lean_lib]]
+name = "RellichKondrachov"
+
+# Added 2026-12-14 for the JointDickman check. Its closure imports StrongPNT.Erdos970.* (files that
+# the repository's patches/StrongPNT-lean4341.patch CREATES; extracted as text with G9-H12 into
+# ../deps/strongpnt/created/) and four upstream PrimeNumberTheoremAnd files (c39a751, patched) that
+# `import Architect`, i.e. LeanArchitect @ 468e8f58fb4ad6e6ad672a08da6d0d0531e95a97 (tarball in
+# ../deps/architect/; its library only records blueprint metadata in environment extensions, and its
+# file-writing code is used only by its executable, which is not built here).
+# These upstream packages build with Lean's default autoImplicit = true; this file keeps the stricter
+# package-wide autoImplicit = false (it can only make elaboration fail, never accept more).
+# Exception (2026-12-14): LeanArchitect's own lakefile sets no options, and Architect/CollectUsed.lean
+# binds its monad `m` implicitly, so it fails under autoImplicit = false. The Architect library alone
+# therefore gets its upstream setting. It is blueprint-metadata tooling with no mathematics; every
+# declaration is still kernel-checked, and the PrimeNumberTheoremAnd/StrongPNT/OAI files stay strict.
+[[lean_lib]]
+name = "Architect"
+leanOptions = { autoImplicit = true }
+
+[[lean_lib]]
+name = "StrongPNT"
+
+# Added 2026-12-14 for the VPVNP check (challenge ComparatorChallenges/VPVNP). Its closure imports 58
+# files from three upstream packages, fetched as pinned tarballs into ../deps/ (complexitylib @242879e,
+# cslib @254e30e, lemmata @a2dd430, subfolder lean/) with the repository's patches/*-lean4341.patch
+# applied as text (import renames and proof-script fixes for this Mathlib; no red flags). Only the
+# files in the closure (tools/vp_files.txt) are copied here. Each library keeps its upstream
+# autoImplicit setting: complexitylib sets false; cslib and lemmata set nothing (Lean default true).
+[[lean_lib]]
+name = "Complexity"
+
+[[lean_lib]]
+name = "Cslib"
+leanOptions = { autoImplicit = true }
+
+[[lean_lib]]
+name = "Lemmata"
+leanOptions = { autoImplicit = true }

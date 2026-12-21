@@ -1,0 +1,24 @@
+Running as unit: run-u32534.service; invocation ID: 5401d35b46d74650854c74631a5d860b
+Building ComparatorChallenges.EffectiveVojta
+[landrun:warn] 2026/12/18 23:05:55 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.EffectiveVojta
+warning: ComparatorChallenges/EffectiveVojta.lean:1035:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveVojta.lean:1042:8: declaration uses `sorry`
+warning: ComparatorChallenges/EffectiveVojta.lean:1049:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 23:05:58 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.EffectiveVojta.Solvers.coverage, OAI.NumberTheory.EffectiveVojta.Solvers.solve_correct, OAI.NumberTheory.EffectiveVojta.Solvers.prescribed_correct, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.EffectiveVojta
+Building OAI.NumberTheory.EffectiveVojta.SolverTheorems
+[landrun:warn] 2026/12/18 23:06:17 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (10251 jobs).
+[landrun:warn] 2026/12/18 23:06:19 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.EffectiveVojta.Solvers.coverage, OAI.NumberTheory.EffectiveVojta.Solvers.solve_correct, OAI.NumberTheory.EffectiveVojta.Solvers.prescribed_correct, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.EffectiveVojta.SolverTheorems
+uncaught exception: Const does not match between challenge and target 'OAI.NumberTheory.EffectiveVojta.Generator.height._proof_1'
+CGROUP-PEAK-BYTES 7506157568
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 1min 55.573s
+CPU time consumed: 1min 59.198s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: EffectiveVojta exit 1 after 116 s

@@ -1,0 +1,9 @@
+Running as unit: run-u32587.service; invocation ID: 674dd438600c4aee8d2d30b78025d32e
+CGROUP-PEAK-BYTES 5943824384
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 15.963s
+CPU time consumed: 11.852s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: export exit 0 after 16 s, 361103142 bytes, 6844884 lines

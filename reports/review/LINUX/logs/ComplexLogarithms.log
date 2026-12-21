@@ -1,0 +1,28 @@
+Running as unit: run-u32567.service; invocation ID: c54b9fd1cc3546149931d5c7fae51384
+Building ComparatorChallenges.ComplexLogarithms
+[landrun:warn] 2026/12/19 00:25:02 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.ComplexLogarithms
+warning: ComparatorChallenges/ComplexLogarithms.lean:15:8: declaration uses `sorry`
+warning: ComparatorChallenges/ComplexLogarithms.lean:21:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 00:25:04 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms, OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_pi_primeLogs, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.ComplexLogarithms
+Building OAI.NumberTheory.Transcendence.MixedTate.NumericalPeriods
+[landrun:warn] 2026/12/19 00:25:10 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (5643 jobs).
+[landrun:warn] 2026/12/19 00:25:11 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms, OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_pi_primeLogs, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.MixedTate.NumericalPeriods
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 00:26:24 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 6609141760
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6min 38.590s
+CPU time consumed: 8min 34.300s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: ComplexLogarithms exit 0 after 399 s

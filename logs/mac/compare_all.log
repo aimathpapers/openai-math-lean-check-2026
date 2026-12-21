@@ -1,0 +1,238 @@
+===== AlgebraicIndependenceEPi
+challenge module ComparatorChallenges.AlgebraicIndependenceEPi: 4 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_pi
+    solution side: theorem in OAI.NumberTheory.Transcendence.Exponential.EulerPi; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 26 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== AlgebraicIndependenceExpPi
+challenge module ComparatorChallenges.AlgebraicIndependenceExpPi: 5 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_exp_pi
+    solution side: theorem in OAI.NumberTheory.Transcendence.Exponential.EulerPi; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_add_pi_e_mul_pi
+    solution side: theorem in OAI.NumberTheory.Transcendence.Exponential.EulerPi; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 46 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== ClassicalABC
+challenge module ComparatorChallenges.ClassicalABC: 6 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.ABC.abc
+    solution side: theorem in OAI.NumberTheory.ABC.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.ABC.abc.variants.lt_constant_mul
+    solution side: theorem in OAI.NumberTheory.ABC.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.ABC.abc.variants.quality
+    solution side: theorem in OAI.NumberTheory.ABC.Main; statement identical to challenge: true
+constants reached from the statements: 3 declared by the challenge (each compared), 49 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== ComplexFourExponentials
+challenge module ComparatorChallenges.ComplexFourExponentials: 4 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.Exponential.four_exponentials_logarithm
+    solution side: theorem in OAI.NumberTheory.Transcendence.Exponential.FourExponentials; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 47 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== ComplexLogarithms
+challenge module ComparatorChallenges.ComplexLogarithms: 5 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.NumericalPeriods; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_pi_primeLogs
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.NumericalPeriods; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 53 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== CurvePeriodApproximation
+challenge module ComparatorChallenges.CurvePeriodApproximation: 14 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.CurvePeriods.irrationality_exponent
+    solution side: theorem in OAI.NumberTheory.Transcendence.CurvePeriods.ApproximationAndSubspace; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.CurvePeriods.polynomial_approximation
+    solution side: theorem in OAI.NumberTheory.Transcendence.CurvePeriods.ApproximationAndSubspace; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.CurvePeriods.simultaneous_approximation
+    solution side: theorem in OAI.NumberTheory.Transcendence.CurvePeriods.ApproximationAndSubspace; statement identical to challenge: true
+constants reached from the statements: 6 declared by the challenge (each compared), 197 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== CurvePeriodSubspace
+challenge module ComparatorChallenges.CurvePeriodSubspace: 21 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.CurvePeriods.projective_subspace
+    solution side: theorem in OAI.NumberTheory.Transcendence.CurvePeriods.ApproximationAndSubspace; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.CurvePeriods.integer_subspace
+    solution side: theorem in OAI.NumberTheory.Transcendence.CurvePeriods.ApproximationAndSubspace; statement identical to challenge: true
+constants reached from the statements: 14 declared by the challenge (each compared), 261 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== EffectiveABC
+challenge module ComparatorChallenges.EffectiveABC: 20 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.ABC.Effective.log_radical_bound
+    solution side: theorem in OAI.NumberTheory.ABC.Effective.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.ABC.Effective.explicit_abc_bound
+    solution side: theorem in OAI.NumberTheory.ABC.Effective.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.ABC.Effective.strict_cutoff
+    solution side: theorem in OAI.NumberTheory.ABC.Effective.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.ABC.Effective.optimal_multiplier
+    solution side: theorem in OAI.NumberTheory.ABC.Effective.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.ABC.Effective.primrec_maximizers
+    solution side: theorem in OAI.NumberTheory.ABC.Effective.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.ABC.Effective.primrec_optimum
+    solution side: theorem in OAI.NumberTheory.ABC.Effective.Main; statement identical to challenge: true
+constants reached from the statements: 14 declared by the challenge (each compared), 84 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== EffectiveVojta
+challenge module ComparatorChallenges.EffectiveVojta: 473 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.EffectiveVojta.Solvers.coverage
+    solution side: theorem in OAI.NumberTheory.EffectiveVojta.SolverTheorems; statement identical to challenge: true
+theorem OAI.NumberTheory.EffectiveVojta.Solvers.solve_correct
+    solution side: theorem in OAI.NumberTheory.EffectiveVojta.SolverTheorems; statement identical to challenge: true
+theorem OAI.NumberTheory.EffectiveVojta.Solvers.prescribed_correct
+    solution side: theorem in OAI.NumberTheory.EffectiveVojta.SolverTheorems; statement identical to challenge: true
+constants reached from the statements: 279 declared by the challenge (each compared), 709 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== EffectiveZilberPink
+challenge module ComparatorChallenges.EffectiveZilberPink: 672 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.AlgebraicGeometry.ZilberPink.Effective.computable_degree_bound
+    solution side: theorem in OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems; statement identical to challenge: true
+theorem OAI.AlgebraicGeometry.ZilberPink.Effective.computable_optimal_listing
+    solution side: theorem in OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems; statement identical to challenge: true
+constants reached from the statements: 341 declared by the challenge (each compared), 718 from Mathlib/Lean (same source module on both sides)
+RESULT: 4 PROBLEM(S)
+    OAI.NumberTheory.Transcendence.Groups.Unipotent: type differs
+    OAI.NumberTheory.Transcendence.Groups.Unipotent: definition body differs
+    OAI.NumberTheory.Transcendence.Groups.IsUnip: type differs
+    OAI.NumberTheory.Transcendence.Groups.IsUnip: definition body differs
+===== ExponentialPowers
+challenge module ComparatorChallenges.ExponentialPowers: 2 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.Exponential.transcendental_two_pow_e
+    solution side: theorem in OAI.NumberTheory.Transcendence.Exponential.Powers; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.Exponential.transcendental_e_pow_e_mul_two_pow_e
+    solution side: theorem in OAI.NumberTheory.Transcendence.Exponential.Powers; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 37 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== ExtendedRiemannHypothesis
+challenge module ComparatorChallenges.ExtendedRiemannHypothesis: 7 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis
+    solution side: theorem in OAI.NumberTheory.ExtendedRiemannHypothesis.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+    solution side: theorem in OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures; statement identical to challenge: true
+theorem OAI.NumberTheory.ERH.extended_riemann_hypothesis
+    solution side: theorem in OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures; statement identical to challenge: true
+constants reached from the statements: 4 declared by the challenge (each compared), 89 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== FourExponentials
+challenge module ComparatorChallenges.FourExponentials: 2 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture
+    solution side: theorem in OAI.NumberTheory.Transcendence.Exponential.FourExponentials; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.Exponential.two_pow_three_pow_transcendental
+    solution side: theorem in OAI.NumberTheory.Transcendence.Exponential.FourExponentials; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 55 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== HeckeArtin
+challenge module ComparatorChallenges.HeckeArtin: 56 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.ExtendedRiemannHypothesis.exists_heckeLFunction
+    solution side: theorem in OAI.NumberTheory.ExtendedRiemannHypothesis.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.ExtendedRiemannHypothesis.exists_artinLFunction
+    solution side: theorem in OAI.NumberTheory.ExtendedRiemannHypothesis.Main; statement identical to challenge: true
+constants reached from the statements: 19 declared by the challenge (each compared), 220 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== HoffmanBasis
+challenge module ComparatorChallenges.HoffmanBasis: 17 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.MixedTate.Hoffman.algebraicIndependent_pi_oddZeta
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.HoffmanBasis; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_rat
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.HoffmanBasis; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_alg
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.HoffmanBasis; statement identical to challenge: true
+constants reached from the statements: 11 declared by the challenge (each compared), 145 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== MinimalFourTermException
+challenge module ComparatorChallenges.MinimalFourTermException: 141 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Vojta.Unbounded.minimal_four_term_exception
+    solution side: theorem in OAI.NumberTheory.Vojta.Unbounded.Four.MinimalException; statement identical to challenge: true
+constants reached from the statements: 85 declared by the challenge (each compared), 353 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== PadicLogarithms
+challenge module ComparatorChallenges.PadicLogarithms: 24 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms
+    solution side: theorem in OAI.NumberTheory.Transcendence.PadicLogarithms.AlgebraicIndependence; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.PadicLogarithms.logarithmRelationIdeal
+    solution side: theorem in OAI.NumberTheory.Transcendence.PadicLogarithms.AlgebraicIndependence; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.PadicLogarithms.logarithmMeasure
+    solution side: theorem in OAI.NumberTheory.Transcendence.PadicLogarithms.AlgebraicIndependence; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.PadicLogarithms.fourExponentials
+    solution side: theorem in OAI.NumberTheory.Transcendence.PadicLogarithms.AlgebraicIndependence; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.PadicLogarithms.leopoldt
+    solution side: theorem in OAI.NumberTheory.Transcendence.PadicLogarithms.AlgebraicIndependence; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.PadicLogarithms.grossKuzmin_localNormLog
+    solution side: theorem in OAI.NumberTheory.Transcendence.PadicLogarithms.AlgebraicIndependence; statement identical to challenge: true
+constants reached from the statements: 10 declared by the challenge (each compared), 266 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== PadicSchanuel
+challenge module ComparatorChallenges.PadicSchanuel: 9 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.PadicSchanuel.trdeg_ge_rationalRank
+    solution side: theorem in OAI.NumberTheory.Transcendence.PadicSchanuel.Theorem; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.PadicSchanuel.finrank_span_discrepancy
+    solution side: theorem in OAI.NumberTheory.Transcendence.PadicSchanuel.Theorem; statement identical to challenge: true
+constants reached from the statements: 7 declared by the challenge (each compared), 145 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== PiPolynomialApproximation
+challenge module ComparatorChallenges.PiPolynomialApproximation: 2 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation.polynomial_approximation
+    solution side: theorem in OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation.simultaneous_approximation
+    solution side: theorem in OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 80 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== RiemannZetaValues
+challenge module ComparatorChallenges.RiemannZetaValues: 5 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_seven
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_nine
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_eleven
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.transcendental_three
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 34 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== Schanuel
+challenge module ComparatorChallenges.Schanuel: 1 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.schanuel
+    solution side: theorem in OAI.NumberTheory.Transcendence.Schanuel; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 50 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== SchanuelDiscrepancies
+challenge module ComparatorChallenges.SchanuelDiscrepancies: 6 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.Schanuel.finrank_span_discrepancy
+    solution side: theorem in OAI.NumberTheory.Transcendence.Schanuel.Discrepancy; statement identical to challenge: true
+theorem OAI.NumberTheory.Transcendence.Schanuel.exists_derivation_discrepancy_eq
+    solution side: theorem in OAI.NumberTheory.Transcendence.Schanuel.Discrepancy; statement identical to challenge: true
+constants reached from the statements: 4 declared by the challenge (each compared), 96 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== SharpHigherABC
+challenge module ComparatorChallenges.SharpHigherABC: 10 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc
+    solution side: theorem in OAI.NumberTheory.Vojta.Unbounded.SharpHigherAbc; statement identical to challenge: true
+constants reached from the statements: 9 declared by the challenge (each compared), 152 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== TranscendentalExpExp
+challenge module ComparatorChallenges.TranscendentalExpExp: 1 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.Exponential.exp_exp_transcendental
+    solution side: theorem in OAI.NumberTheory.Transcendence.Exponential.Powers; statement identical to challenge: true
+constants reached from the statements: 0 declared by the challenge (each compared), 18 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== TruncatedVojta
+challenge module ComparatorChallenges.TruncatedVojta: 229 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Vojta.truncated_height_inequality
+    solution side: theorem in OAI.NumberTheory.Vojta.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.Vojta.height_bound_on_open
+    solution side: theorem in OAI.NumberTheory.Vojta.Main; statement identical to challenge: true
+theorem OAI.NumberTheory.Vojta.strong_bombieri_lang
+    solution side: theorem in OAI.NumberTheory.Vojta.Main; statement identical to challenge: true
+constants reached from the statements: 131 declared by the challenge (each compared), 603 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== UnboundedVojta
+challenge module ComparatorChallenges.UnboundedVojta: 182 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Vojta.Unbounded.relative_truncated_height_inequality
+    solution side: theorem in OAI.NumberTheory.Vojta.Unbounded.RelativeTruncatedHeight; statement identical to challenge: true
+constants reached from the statements: 101 declared by the challenge (each compared), 513 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH
+===== ZagierMZV
+challenge module ComparatorChallenges.ZagierMZV: 17 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV.zagier_conjecture
+    solution side: theorem in OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV; statement identical to challenge: true
+constants reached from the statements: 13 declared by the challenge (each compared), 95 from Mathlib/Lean (same source module on both sides)
+RESULT: MATCH

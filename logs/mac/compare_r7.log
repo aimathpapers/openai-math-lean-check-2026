@@ -1,0 +1,34 @@
+=== SubexponentialSAT
+challenge module ComparatorChallenges.SubexponentialSAT: 140 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.exact_count_and_sat
+    solution side: theorem in OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.Final; statement identical to challenge: true
+constants reached from the statements: 68 declared by the challenge (each compared), 152 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== ErdosReciprocal
+challenge module ComparatorChallenges.ErdosReciprocal: 4 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Erdos3.manuscriptReciprocalProgressionTheorem
+    solution side: theorem in OAI.Combinatorics.Progressions.Results.Conclusions; statement identical to challenge: true
+constants reached from the statements: 3 declared by the challenge (each compared), 32 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0
+=== LocalSmoothing
+challenge module ComparatorChallenges.LocalSmoothing: 25 constants; imports: #[Init, Init, Mathlib]
+theorem OAI.Analysis.Fourier.LocalSmoothing.Comparator.euclidean_local_smoothing
+    solution side: theorem in OAI.Analysis.Fourier.LocalSmoothing.Comparator; statement identical to challenge: true
+theorem OAI.Analysis.Fourier.LocalSmoothing.Comparator.bochner_riesz
+    solution side: theorem in OAI.Analysis.Fourier.LocalSmoothing.Comparator; statement identical to challenge: true
+theorem OAI.Analysis.Fourier.LocalSmoothing.Comparator.spherical_restriction
+    solution side: theorem in OAI.Analysis.Fourier.LocalSmoothing.Comparator; statement identical to challenge: true
+theorem OAI.Analysis.Fourier.LocalSmoothing.Comparator.kakeya_maximal
+    solution side: theorem in OAI.Analysis.Fourier.LocalSmoothing.Comparator; statement identical to challenge: true
+theorem OAI.Analysis.Fourier.LocalSmoothing.Comparator.kakeya
+    solution side: theorem in OAI.Analysis.Fourier.LocalSmoothing.Comparator; statement identical to challenge: true
+theorem OAI.Analysis.Fourier.LocalSmoothing.Comparator.stein_square
+    solution side: theorem in OAI.Analysis.Fourier.LocalSmoothing.Comparator; statement identical to challenge: true
+constants reached from the statements: 19 declared by the challenge (each compared), 228 from Mathlib/Lean (same source module on both sides)
+declarations whose universe-parameter NAMES differ (compared after positional renaming): 0 []
+RESULT: MATCH
+exit 0

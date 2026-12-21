@@ -1,0 +1,27 @@
+Running as unit: run-u32517.service; invocation ID: a9e54e6ec9504b5a8b165b2fbd34e20b
+Building ComparatorChallenges.ErdosReciprocal
+[landrun:warn] 2026/12/18 19:17:57 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.ErdosReciprocal
+warning: ComparatorChallenges/ErdosReciprocal.lean:31:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 19:17:59 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Erdos3.manuscriptReciprocalProgressionTheorem, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.ErdosReciprocal
+Building OAI.Combinatorics.Progressions.Main
+[landrun:warn] 2026/12/18 19:18:02 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (13697 jobs).
+[landrun:warn] 2026/12/18 19:18:05 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Erdos3.manuscriptReciprocalProgressionTheorem, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Combinatorics.Progressions.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 19:23:36 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 27802001408
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 40min 16.374s
+CPU time consumed: 56min 3.904s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: ErdosReciprocal exit 0 after 2417 s

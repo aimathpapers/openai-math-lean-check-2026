@@ -1,0 +1,53 @@
+modules audited: 1420
+declared in these modules: 30046 theorems, 12202 definitions, 46 opaque, 2338 other (inductive types, constructors, recursors, ...)
+AXIOMS DECLARED in these modules: 0
+unsafe constants in these modules: 0
+opaque constants: 46
+    OAI.NumberTheory.ABC.Witt.W.setup   (in OAI.NumberTheory.ABC.Witt.Vec)
+    _private.OAI.NumberTheory.Transcendence.Arith.Scl.AppKey.0.OAI.NumberTheory.Transcendence.Arith.Scl.AppKey.key.step   (in OAI.NumberTheory.Transcendence.Arith.Scl.AppKey)
+    _private.OAI.NumberTheory.Transcendence.Arith.Scl.AppKey.0.OAI.NumberTheory.Transcendence.Arith.Scl.AppKey.propLike   (in OAI.NumberTheory.Transcendence.Arith.Scl.AppKey)
+    OAI.NumberTheory.Transcendence.Arith.Scl.AppKey.key   (in OAI.NumberTheory.Transcendence.Arith.Scl.AppKey)
+    OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore.evalBundle   (in OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore)
+    OAI.NumberTheory.Transcendence.Arith.Scl.Input.condition   (in OAI.NumberTheory.Transcendence.Arith.Scl)
+    OAI.NumberTheory.Transcendence.Arith.Scl.Input.ingest   (in OAI.NumberTheory.Transcendence.Arith.Scl)
+    _private.OAI.NumberTheory.Transcendence.Arith.Scl.0.OAI.NumberTheory.Transcendence.Arith.Scl.Input.ingest.points   (in OAI.NumberTheory.Transcendence.Arith.Scl)
+    OAI.NumberTheory.Transcendence.Arith.Scl.Front.prove   (in OAI.NumberTheory.Transcendence.Arith.Scl)
+    _private.OAI.NumberTheory.Transcendence.Arith.Scl.0.OAI.NumberTheory.Transcendence.Arith.Scl.Input.tree.go   (in OAI.NumberTheory.Transcendence.Arith.Scl)
+    _private.OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound.0.OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore.num?   (in OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound)
+    _private.OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound.0.OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore.deriveCore   (in OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound)
+    _private.OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound.0.OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore.derive   (in OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound)
+    OAI.NumberTheory.Transcendence.Arith.Scl.Gen.parseSide   (in OAI.NumberTheory.Transcendence.Arith.Scl.Generate)
+    OAI.NumberTheory.Transcendence.Arith.Scl.Gen.close   (in OAI.NumberTheory.Transcendence.Arith.Scl.Generate)
+    _private.OAI.NumberTheory.Transcendence.Arith.Scl.Generate.0.OAI.NumberTheory.Transcendence.Arith.Scl.Gen.scalar?.both   (in OAI.NumberTheory.Transcendence.Arith.Scl.Generate)
+    OAI.NumberTheory.Transcendence.Arith.Scl.Gen.scalar?   (in OAI.NumberTheory.Transcendence.Arith.Scl.Generate)
+    OAI.NumberTheory.Transcendence.Arith.Scl.Monomial.merge   (in OAI.NumberTheory.Transcendence.Arith.Scl.Generate)
+    _private.OAI.NumberTheory.Transcendence.Arith.Scl.Generate.0.OAI.NumberTheory.Transcendence.Arith.Scl.Gen.emit.chain   (in OAI.NumberTheory.Transcendence.Arith.Scl.Generate)
+    _private.OAI.NumberTheory.Transcendence.Arith.Scl.Generate.0.OAI.NumberTheory.Transcendence.Arith.Scl.Gen.compatible.same   (in OAI.NumberTheory.Transcendence.Arith.Scl.Generate)
+modules with separate exported and private parts: 1329
+exported constants compared with the full data: 68276
+    exported constant missing from full data: 0
+    exported TYPE differs from full type: 0
+    exported VALUE differs from full value (where both present): 0
+    kind pairing inductive (exported) / inductive (full): 1424
+    kind pairing axiom (exported) / theorem (full): 38346
+    kind pairing definition (exported) / definition (full): 18948
+    kind pairing constructor (exported) / constructor (full): 1804
+    kind pairing theorem (exported) / theorem (full): 5410
+    kind pairing axiom (exported) / definition (full): 860
+    kind pairing axiom (exported) / opaque (full): 60
+    kind pairing recursor (exported) / recursor (full): 1424
+distinct outside constants referred to: 17222
+    refers to sorryAx: false
+    refers to Lean.ofReduceBool: false
+    refers to Lean.trustCompiler: false
+    refers to Lean.reduceBool: false
+    refers to Lean.reduceNat: false
+    refers to propext: true
+    refers to Classical.choice: true
+    refers to Quot.sound: false
+outside constants not found in Mathlib/Lean environment: 0
+outside constants that LOOK like axioms at the exported level: 2
+defining modules consulted: 2017
+OUTSIDE AXIOMS actually referred to (from full module data): 2
+    Classical.choice   (in Init.Prelude)
+    propext   (in Init.Core)

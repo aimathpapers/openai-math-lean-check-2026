@@ -1,0 +1,47 @@
+modules audited: 3243
+declared in these modules: 60141 theorems, 19187 definitions, 12 opaque, 3978 other (inductive types, constructors, recursors, ...)
+AXIOMS DECLARED in these modules: 0
+unsafe constants in these modules: 0
+opaque constants: 12
+    OAI.Yamabe.Manifolds.Jet.ext   (in OAI.Yamabe.Manifolds.Jet.Attributes)
+    _private.OAI.Yamabe.Manifolds.SmoothVariants.0.OAI.Yamabe.Manifolds.SmoothVariants.withArgs   (in OAI.Yamabe.Manifolds.SmoothVariants)
+    _private.OAI.Yamabe.Manifolds.SmoothVariants.0.OAI.Yamabe.Manifolds.SmoothVariants.genHyps   (in OAI.Yamabe.Manifolds.SmoothVariants)
+    _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor   (in OAI.Yamabe.Fredholm.DeterminantOrientation)
+    OAI.Yamabe.Manifolds.Density.selectDen   (in OAI.Yamabe.Manifolds.Density.Integral)
+    OAI.Yamabe.Manifolds.Density.selectVolume   (in OAI.Yamabe.Manifolds.Density.Integral)
+    OAI.Yamabe.Manifolds.Density.wrapped._@.OAI.Yamabe.Manifolds.Density.Integral.3887147020._hygCtx._hyg.2   (in OAI.Yamabe.Manifolds.Density.Integral)
+    OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation   (in OAI.Yamabe.Cohomology.CochainComplex)
+    OAI.ext._@.OAI.DifferentialTopology.Differential.1620306592._hygCtx._hyg.3   (in OAI.DifferentialTopology.Differential)
+    OAI.extProc._@.OAI.DifferentialTopology.Differential.1620306592._hygCtx._hyg.3   (in OAI.DifferentialTopology.Differential)
+    _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient   (in OAI.Yamabe.Fredholm.Orientation)
+    OAI.Yamabe.Manifolds.Differentiate.ext   (in OAI.Yamabe.Manifolds.Differentiate.Attributes)
+modules with separate exported and private parts: 2615
+exported constants compared with the full data: 118470
+    exported constant missing from full data: 0
+    exported TYPE differs from full type: 0
+    exported VALUE differs from full value (where both present): 0
+    kind pairing inductive (exported) / inductive (full): 2480
+    kind pairing axiom (exported) / theorem (full): 74210
+    kind pairing definition (exported) / definition (full): 27172
+    kind pairing constructor (exported) / constructor (full): 2806
+    kind pairing theorem (exported) / theorem (full): 7822
+    kind pairing axiom (exported) / definition (full): 1484
+    kind pairing axiom (exported) / opaque (full): 16
+    kind pairing recursor (exported) / recursor (full): 2480
+distinct outside constants referred to: 16375
+    refers to sorryAx: false
+    refers to Lean.ofReduceBool: false
+    refers to Lean.trustCompiler: false
+    refers to Lean.reduceBool: false
+    refers to Lean.reduceNat: false
+    refers to propext: true
+    refers to Classical.choice: true
+    refers to Quot.sound: true
+outside constants not found in Mathlib/Lean environment: 0
+outside constants that LOOK like axioms at the exported level: 3
+defining modules consulted: 1714
+OUTSIDE AXIOMS actually referred to (from full module data): 3
+    Quot.sound   (in Init.Prelude)
+    Classical.choice   (in Init.Prelude)
+    propext   (in Init.Core)
+exit 0 after 69 s

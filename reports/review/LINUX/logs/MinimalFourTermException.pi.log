@@ -1,0 +1,27 @@
+Running as unit: run-u32582.service; invocation ID: 0b25aaa8896241eb8050a7243c795b49
+Building ComparatorChallenges.MinimalFourTermException
+[landrun:warn] 2026/12/19 02:27:51 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.MinimalFourTermException
+warning: ComparatorChallenges/MinimalFourTermException.lean:378:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/19 02:27:54 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Vojta.Unbounded.minimal_four_term_exception, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.MinimalFourTermException
+Building OAI.NumberTheory.Vojta.Unbounded.Four.MinimalException
+[landrun:warn] 2026/12/19 02:28:16 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (5457 jobs).
+[landrun:warn] 2026/12/19 02:28:17 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Vojta.Unbounded.minimal_four_term_exception, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Vojta.Unbounded.Four.MinimalException
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/19 02:29:19 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 14180220928
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 4min 25.510s
+CPU time consumed: 5min 25.991s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: MinimalFourTermException exit 0 after 265 s

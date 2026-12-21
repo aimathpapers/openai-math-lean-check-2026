@@ -1,0 +1,29 @@
+Running as unit: run-u32560.service; invocation ID: 9a5ef50ad8114b84aab041eee27e0cb3
+Building ComparatorChallenges.CurvePeriodApproximation
+[landrun:warn] 2026/12/18 23:37:14 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.CurvePeriodApproximation
+warning: ComparatorChallenges/CurvePeriodApproximation.lean:37:8: declaration uses `sorry`
+warning: ComparatorChallenges/CurvePeriodApproximation.lean:44:8: declaration uses `sorry`
+warning: ComparatorChallenges/CurvePeriodApproximation.lean:55:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 23:37:16 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.CurvePeriods.irrationality_exponent, OAI.NumberTheory.Transcendence.CurvePeriods.polynomial_approximation, OAI.NumberTheory.Transcendence.CurvePeriods.simultaneous_approximation, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.CurvePeriodApproximation
+Building OAI.NumberTheory.Transcendence.CurvePeriods.ApproximationAndSubspace
+[landrun:warn] 2026/12/18 23:37:24 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9874 jobs).
+[landrun:warn] 2026/12/18 23:37:26 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Transcendence.CurvePeriods.irrationality_exponent, OAI.NumberTheory.Transcendence.CurvePeriods.polynomial_approximation, OAI.NumberTheory.Transcendence.CurvePeriods.simultaneous_approximation, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Transcendence.CurvePeriods.ApproximationAndSubspace
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 23:38:46 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 6829379584
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6min 40.824s
+CPU time consumed: 8min 38.569s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: CurvePeriodApproximation exit 0 after 401 s

@@ -1,0 +1,24 @@
+(version 1)
+;; Sandbox profile for compiling Lean files from an untrusted source (written by the checking session).
+;; No network at all. Writes only inside the build folder and system temp folders.
+;; The home folder is unreadable except the Lean toolchain and the build folder.
+(allow default)
+(deny network*)
+(deny file-write*)
+(allow file-write*
+  (subpath "$BUILD")
+  (subpath "/private/tmp")
+  (subpath "/private/var/folders")
+  (subpath "/dev"))
+(deny file-read* (subpath "$HOME"))
+(allow file-read-metadata
+  (literal "/Users")
+  (literal "$HOME")
+  (literal "$HOME/.elan")
+  (literal "$HOME/Desktop")
+  (literal "$WORK")
+  (literal "$WORK/download")
+  (literal "$WORK/download/openai_math"))
+(allow file-read*
+  (subpath "$HOME/.elan/toolchains")
+  (subpath "$BUILD"))

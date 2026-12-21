@@ -1,0 +1,22 @@
+Running as unit: run-u32553.service; invocation ID: 3202a89b46fd4ff99d179ae6ab55bece
+Building ComparatorChallenges.MinimalFourTermException
+[landrun:warn] 2026/12/18 23:22:28 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.MinimalFourTermException
+warning: ComparatorChallenges/MinimalFourTermException.lean:378:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 23:22:31 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Vojta.Unbounded.minimal_four_term_exception, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.MinimalFourTermException
+Building OAI.NumberTheory.Vojta.Unbounded.Four.MinimalException
+[landrun:warn] 2026/12/18 23:22:45 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (5457 jobs).
+[landrun:warn] 2026/12/18 23:22:46 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.NumberTheory.Vojta.Unbounded.minimal_four_term_exception, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.NumberTheory.Vojta.Unbounded.Four.MinimalException
+uncaught exception: Const does not match between challenge and target 'OAI.NumberTheory.Vojta.Unbounded.Four.Curve.instIsPrimePolyIdeal'
+CGROUP-PEAK-BYTES 4740939776
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 1min 17.351s
+CPU time consumed: 1min 19.994s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: MinimalFourTermException exit 1 after 77 s

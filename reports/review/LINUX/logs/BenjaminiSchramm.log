@@ -1,0 +1,29 @@
+Running as unit: run-u32505.service; invocation ID: f408bc7d59cf40708150103cf17f40f0
+Building ComparatorChallenges.BenjaminiSchramm
+[landrun:warn] 2026/12/18 18:35:24 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8924/8924] Replayed ComparatorChallenges.BenjaminiSchramm
+warning: ComparatorChallenges/BenjaminiSchramm.lean:217:8: declaration uses `sorry`
+warning: ComparatorChallenges/BenjaminiSchramm.lean:223:8: declaration uses `sorry`
+warning: ComparatorChallenges/BenjaminiSchramm.lean:229:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+[landrun:warn] 2026/12/18 18:35:27 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Percolation.BenjaminiSchramm.full_main, OAI.Percolation.BenjaminiSchramm.cayley_main, OAI.Percolation.BenjaminiSchramm.critical_laws, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.BenjaminiSchramm
+Building OAI.Probability.BenjaminiSchramm.Main
+[landrun:warn] 2026/12/18 18:35:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (9893 jobs).
+[landrun:warn] 2026/12/18 18:35:45 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Percolation.BenjaminiSchramm.full_main, OAI.Percolation.BenjaminiSchramm.cayley_main, OAI.Percolation.BenjaminiSchramm.critical_laws, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Probability.BenjaminiSchramm.Main
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/18 18:36:41 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+CGROUP-PEAK-BYTES 13708206080
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 4min 1.864s
+CPU time consumed: 4min 56.584s
+Memory peak: 256.0K
+Memory swap peak: 0B
+FW: BenjaminiSchramm exit 0 after 242 s

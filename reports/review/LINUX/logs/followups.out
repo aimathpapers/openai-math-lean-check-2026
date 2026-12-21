@@ -1,0 +1,9 @@
+FW: PeriodicGroup exit 0 after 120 s
+FW: LogspaceEquality exit 0 after 148 s
+FW: SubexponentialSAT exit 0 after 1468 s
+FW: TruncatedVojta exit 0 after 591 s
+FW: UnboundedVojta exit 0 after 520 s
+FW: EffectiveVojta exit 0 after 523 s
+FW: EffectiveZilberPink exit 1 after 827 s
+FW: MinimalFourTermException exit 0 after 265 s
+FW: SmoothPoincareClearing exit 1 after 14400 s

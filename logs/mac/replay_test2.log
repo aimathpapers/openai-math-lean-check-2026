@@ -1,0 +1,15 @@
+replaying 6 modules, at most 1 at a time
+ok OAI.NumberTheory.Transcendence.Schanuel
+progress: 1 ok, 0 failed, of 6
+ok Check.SchanuelClosed
+progress: 2 ok, 0 failed, of 6
+ok OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems
+progress: 3 ok, 0 failed, of 6
+ok OAI.NumberTheory.Vojta.Main
+progress: 4 ok, 0 failed, of 6
+ok Check.ArchiveErhProved
+progress: 5 ok, 0 failed, of 6
+ok Check.ErhArchive
+progress: 6 ok, 0 failed, of 6
+REPLAY DONE: 6 ok, 0 failed, of 6
+G9-H08: replay exit 0 after 52 s

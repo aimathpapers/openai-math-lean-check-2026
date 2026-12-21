@@ -1,0 +1,114 @@
+modules audited: 33562
+declared in these modules: 1008148 theorems, 419754 definitions, 4216 opaque, 64083 other (inductive types, constructors, recursors, ...)
+AXIOMS DECLARED in these modules: 86
+    Lake.FacetOut.lean_lib.shared   (in Lake.Build.Facets)
+    Lake.FacetOut.module.ltar   (in Lake.Build.Facets)
+    Lake.FacetOut.input_dir.default   (in Lake.Build.Facets)
+    Lake.FacetOut.package.optBarrel   (in Lake.Build.Facets)
+    Lake.FacetOut.package.optCache   (in Lake.Build.Facets)
+    Lake.FacetOut.module.header   (in Lake.Build.Facets)
+    Lake.FacetOut.module.lean   (in Lake.Build.Facets)
+    Lake.FacetOut.module.o.export   (in Lake.Build.Facets)
+    Lake.FacetOut.module.c.o.export   (in Lake.Build.Facets)
+    Lake.FacetOut.package.extraDep   (in Lake.Build.Facets)
+    Lake.FacetOut.lean_exe.exe   (in Lake.Build.Facets)
+    Lake.FacetOut.extern_lib.static   (in Lake.Build.Facets)
+    Lake.FacetOut.module.ilean   (in Lake.Build.Facets)
+    Lake.FacetOut.module.c   (in Lake.Build.Facets)
+    Lake.FacetOut.lean_lib.extraDep   (in Lake.Build.Facets)
+    Lake.FacetOut.module.c.o   (in Lake.Build.Facets)
+    Lake.FacetOut.module.olean   (in Lake.Build.Facets)
+    Lake.FacetOut.module.ir   (in Lake.Build.Facets)
+    Lake.FacetOut.module.bc.o   (in Lake.Build.Facets)
+    Lake.FacetOut.module.importInfo   (in Lake.Build.Facets)
+    Lake.FacetOut.extern_lib.dynlib   (in Lake.Build.Facets)
+    Lake.FacetOut.module.o   (in Lake.Build.Facets)
+    Lake.FacetOut.module.depHash   (in Lake.Build.Facets)
+    Lake.FacetOut.module.bc   (in Lake.Build.Facets)
+    Lake.FacetOut.module.o.noexport   (in Lake.Build.Facets)
+    Lake.FacetOut.extern_lib.shared   (in Lake.Build.Facets)
+    Lake.FacetOut.module.c.o.noexport   (in Lake.Build.Facets)
+    Lake.FacetOut.module.linkInfoNoExport   (in Lake.Build.Facets)
+    Lake.FacetOut.module.olean.server   (in Lake.Build.Facets)
+    Lake.FacetOut.input_file.default   (in Lake.Build.Facets)
+    Lake.FacetOut.package.release   (in Lake.Build.Facets)
+    Lake.FacetOut.lean_lib.leanArts   (in Lake.Build.Facets)
+    Lake.FacetOut.lean_lib.static.export   (in Lake.Build.Facets)
+    Lake.FacetOut.module.deps   (in Lake.Build.Facets)
+    Lake.FacetOut.module.importAllArts   (in Lake.Build.Facets)
+    Lake.FacetOut.module.ir.sig   (in Lake.Build.Facets)
+    Lake.FacetOut.module.importArts   (in Lake.Build.Facets)
+    Lake.FacetOut.module.olean.private   (in Lake.Build.Facets)
+    Lake.FacetOut.lean_exe.default   (in Lake.Build.Facets)
+    Lake.FacetOut.lean_lib.default   (in Lake.Build.Facets)
+unsafe constants in these modules: 824
+    _private.Architect.Load.0.Architect.envOfImports.unsafe_1   (in Architect.Load)
+    Std.Http.Server.instImpl._@.Std.Http.Server.Connection.3058719504._hygCtx._hyg.8   (in Std.Http.Server.Connection)
+    Lean.ParserCompiler.registerParserCompiler   (in Lean.ParserCompiler)
+    _private.Lean.Elab.Tactic.Grind.DSimprocDSL.0.Lean.Elab.Tactic.Grind.initFn._@.Lean.Elab.Tactic.Grind.DSimprocDSL.94594544._hygCtx._hyg.2   (in Lean.Elab.Tactic.Grind.DSimprocDSL)
+    Lean.PrettyPrinter.registerParserCompilers   (in Lean.PrettyPrinter)
+    _private.Init.Data.List.Attach.0.List.attachWithImpl   (in Init.Data.List.Attach)
+    _private.Lean.Meta.Tactic.Grind.EMatchTheoremPtr.0.Lean.Meta.Grind.isSameEMatchTheoremPtr.unsafe_1   (in Lean.Meta.Tactic.Grind.EMatchTheoremPtr)
+    Lean.Meta.Grind.hashEMatchTheoremPtr.unsafe_1   (in Lean.Meta.Tactic.Grind.EMatchTheoremPtr)
+    _private.Lean.Server.CodeActions.Basic.0.Lean.Server.evalCodeActionProviderUnsafe   (in Lean.Server.CodeActions.Basic)
+    _private.Lean.PrettyPrinter.Formatter.0.Lean.PrettyPrinter.initFn._@.Lean.PrettyPrinter.Formatter.2023902769._hygCtx._hyg.2   (in Lean.PrettyPrinter.Formatter)
+    Lean.PrettyPrinter.Formatter.formatterForKindUnsafe   (in Lean.PrettyPrinter.Formatter)
+    _private.Lean.PrettyPrinter.Formatter.0.Lean.PrettyPrinter.initFn._@.Lean.PrettyPrinter.Formatter.4150507199._hygCtx._hyg.2   (in Lean.PrettyPrinter.Formatter)
+    _private.Lean.Elab.Frontend.0.Lean.Elab.readModuleArtifactRegions   (in Lean.Elab.Frontend)
+    _private.Lean.Elab.Frontend.0.Lean.Elab.runFrontend.unsafe_12   (in Lean.Elab.Frontend)
+    _private.Lean.Elab.Frontend.0.Lean.Elab.runFrontend.unsafe_1   (in Lean.Elab.Frontend)
+    _private.Lean.Elab.Frontend.0.Lean.Elab.runFrontend.unsafe_4   (in Lean.Elab.Frontend)
+    _private.Lean.Elab.Frontend.0.Lean.Elab.loadIncrSnapshot   (in Lean.Elab.Frontend)
+    _private.Lean.Elab.Frontend.0.Lean.Elab.runFrontend.unsafe_7   (in Lean.Elab.Frontend)
+    _private.Batteries.Tactic.Lint.Basic.0.Batteries.Tactic.Lint.getLinter.unsafe_1   (in Batteries.Tactic.Lint.Basic)
+    _private.Batteries.Data.MLList.Basic.0.MLList.MLListImpl.ctorElim   (in Batteries.Data.MLList.Basic)
+opaque constants: 4216
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.isLevelDefEqS   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.process.processOffset   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.process.checkLetVar   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.process.processAppWithInfo   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.process.processApp   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.decLevel?.processMax   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.decLevel?   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.process   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.process.checkMVar   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.process.processConstApp   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.isDefEqMain   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.process.processAppDefault   (in Lean.Meta.Sym.Pattern)
+    _private.Lean.Meta.Sym.Pattern.0.Lean.Meta.Sym.processLevel.go   (in Lean.Meta.Sym.Pattern)
+    Mathlib.Tactic.Determinant.certIterStepEntry   (in Mathlib.Tactic.Determinant.Bird.Cert)
+    Mathlib.Tactic.Determinant.certDiag   (in Mathlib.Tactic.Determinant.Bird.Cert)
+    Mathlib.Tactic.Determinant.certTail   (in Mathlib.Tactic.Determinant.Bird.Cert)
+    _private.Architect.Load.0.Architect.envOfImports.unsafe_impl_2   (in Architect.Load)
+    Aesop.optimizeFocusRenameI   (in Aesop.Script.OptimizeSyntax)
+    _private.Aesop.Script.OptimizeSyntax.0.Aesop.addIdents   (in Aesop.Script.OptimizeSyntax)
+    _private.Mathlib.Tactic.FastInstance.0.Mathlib.Elab.FastInstance.makeFastInstance   (in Mathlib.Tactic.FastInstance)
+modules with separate exported and private parts: 27414
+exported constants compared with the full data: 2331094
+    exported constant missing from full data: 0
+    exported TYPE differs from full type: 0
+    exported VALUE differs from full value (where both present): 0
+    kind pairing inductive (exported) / inductive (full): 39200
+    kind pairing axiom (exported) / theorem (full): 1434054
+    kind pairing definition (exported) / definition (full): 565930
+    kind pairing axiom (exported) / axiom (full): 172
+    kind pairing opaque (exported) / opaque (full): 174
+    kind pairing quot (exported) / quot (full): 8
+    kind pairing constructor (exported) / constructor (full): 48386
+    kind pairing theorem (exported) / theorem (full): 127436
+    kind pairing axiom (exported) / definition (full): 71272
+    kind pairing axiom (exported) / opaque (full): 4954
+    kind pairing recursor (exported) / recursor (full): 39508
+distinct outside constants referred to: 0
+    refers to sorryAx: true
+    refers to Lean.ofReduceBool: false
+    refers to Lean.trustCompiler: true
+    refers to Lean.reduceBool: true
+    refers to Lean.reduceNat: true
+    refers to propext: true
+    refers to Classical.choice: true
+    refers to Quot.sound: true
+outside constants not found in Mathlib/Lean environment: 0
+outside constants that LOOK like axioms at the exported level: 0
+defining modules consulted: 0
+OUTSIDE AXIOMS actually referred to (from full module data): 0
