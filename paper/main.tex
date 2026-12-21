@@ -40,7 +40,8 @@ rejected by either kernel. (ii) Four challenges for which we found no other publ
 (iii) A kernel replay of all 46{,}808 compiled OpenAI modules ``as compiled'', which finishes where
 full-body replay runs out of memory. (iv) Statement observations: three December statements come
 from an unpublished source document, although OpenAI's scope notes file them under the published
-papers, and three outer hypotheses are never shown to be satisfiable in Lean. (v) A false rejection by
+papers, and the effective Zilber--Pink theorems assume models of all mixed Shimura varieties, which
+nothing in the release constructs. (v) A false rejection by
 \textsf{nanoda} caused by its eager substitution of \code{let} values, reproduced with Lean's own kernel.
 An open \textsf{nanoda} pull request removes this cause, but reports only performance failures.
 \end{abstract}
@@ -180,13 +181,28 @@ Our runs of the other challenges are on the December commit; the bulk runs are o
   comments cite an unpublished document, ``Main'', by line numbers and labels, and one of those labels occurs in none
   of the repository's 8{,}331 \code{.tex} files. Yet \code{lean/docs/383.md} lists all three under the
   published papers. Their statements can therefore not be compared with a source.
-\item \textbf{Inhabitedness.} The truncated-Vojta theorems quantify over a log pair, the effective-Vojta
-  ones over a \code{Problem}, and the effective Zilber--Pink ones over a \code{System} of algebraic models for
-  every Shimura datum and level. No instance of any of the three is constructed in Lean. If one of
-  these types were empty, its theorems would hold vacuously, and the proofs would not notice.
-  For truncated Vojta this is partly mitigated: its specialisation to $\mathbb{P}^1$ minus three points
-  implies \textit{abc}, which we proved in Lean from the statement given the standard facts about
-  $\mathbb{P}^1$ that it needs.
+\item \textbf{Hypotheses never instantiated.} If a theorem's hypothesis could never be met, the theorem would
+  hold vacuously and its proof would not notice. We searched the source of the three solution libraries
+  for concrete instances of the less standard hypotheses. What the library does about this varies:
+  \begin{itemize}
+  \item Truncated Vojta, Theorem~A, the inequality that implies \textit{abc}, has only standard hypotheses: a
+    smooth proper variety, a normal-crossings divisor, a big line bundle and an integral model. The library
+    proves that integral models exist and every line bundle has a Weil height on any integral proper
+    variety over a number field (\code{Comparison.arithmetic}), and that ample line bundles are big. Our own
+    reduction of \textit{abc} to Theorem~A on $\mathbb{P}^1$ assumes such facts for $\mathbb{P}^1$ rather than deriving
+    them from the library.
+  \item Truncated Vojta, Theorems~B and~C, assume the pair is of log general type (\code{Pair}). The library
+    proves this equivalent to its own internal notion, but proves it for no concrete pair.
+  \item Effective Vojta: the library builds a \code{Problem} from any smooth projective variety with a
+    normal-crossings divisor, a big line bundle and the required encoding data
+    (\code{Problem.onProjective}), and proves that the needed presentations exist. It never applies this to
+    a concrete variety.
+  \item Effective Zilber--Pink: both theorems assume a \code{System}, that is, algebraic models for every mixed
+    Shimura datum and level with their Hecke and functorial maps. In substance this is the existence of
+    canonical models of all mixed Shimura varieties. Neither this structure nor OpenAI's internal version of
+    it is constructed anywhere in the library. Of the three families, this is the one where Lean does
+    least to exclude vacuity.
+  \end{itemize}
 \item \textbf{Standard statements.} \textit{abc}, RH and ERH, Schanuel, the Siegel-zero bound, the zero-free
   region $\operatorname{Re}s>7/8$, the irrationality measure of $\pi$, power-free values and the joint Dickman law
   are stated in Mathlib terms and match their usual forms. For the Hecke $L$-function of
@@ -200,8 +216,9 @@ Our runs of the other challenges are on the December commit; the bulk runs are o
   functional equation, using our own proof that Dedekind zeta functions do not vanish on
   $\operatorname{Re}s\ge 1$.
 \end{itemize}
-These reviews were drafted by AI agents. The provenance finding was confirmed directly. The detailed
-comparisons with the manuscripts have not been re-checked line by line by a person.
+These reviews were drafted by AI agents. The provenance and hypothesis findings were confirmed directly
+against the source. The detailed comparisons with the manuscripts have not been re-checked line by line
+by a person.
 
 \subsection{A false rejection in \textsf{nanoda}, reproduced with Lean's kernel}\label{sec:let}
 \textsf{nanoda} rejects the private theorem \code{PolynomialAction.baseChange\_fixed} in

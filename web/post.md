@@ -49,8 +49,9 @@ This matches Sutherland's result.
    "Main", yet OpenAI's own notes list them under the published papers.
    - One of the three, "sharp higher abc", is abc made uniform over every number field. That is much
      stronger than abc itself.
-   - Three other statements rest on hypotheses that are never shown to be satisfiable. If no object met
-     them, the theorems would be true but empty.
+   - The effective Zilber–Pink theorems assume that algebraic models exist for every mixed Shimura
+     variety, and nothing in the release constructs them. If a slip in how that assumption is written
+     down meant it could never hold, the theorems would be true but empty.
 
 3. **A bug in nanoda, not in the proof.** When a proof says "let x of type T be v", nanoda forgets T and
    works out the type from v. In one proof that loses information, and nanoda rejects a valid step.
