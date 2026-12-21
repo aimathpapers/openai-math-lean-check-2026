@@ -1,7 +1,7 @@
 ---
 title: "Checking OpenAI's machine proofs of the abc conjecture: what an independent check adds"
 date: 2026-12-XX
-author: "[Author name]"
+author: "John Savva"
 ---
 
 On 12 December, OpenAI posted about 4.45 million lines of Lean, a language for machine-checked proofs.
@@ -19,7 +19,8 @@ independent proof checkers. Others got there first, and more thoroughly:
   repository.
 
 So this post is mainly a record of a replication, plus the few things my check adds. The details are in
-the note [link to PDF], and every script and log is on GitHub [link].
+the [note (PDF)](https://github.com/aimathpapers/openai-math-lean-check-2026/blob/main/paper/main.pdf), and every script and log is
+on [GitHub](https://github.com/aimathpapers/openai-math-lean-check-2026).
 
 ## The replication
 
@@ -78,4 +79,4 @@ The checking was planned and carried out by AI agents, Anthropic's Claude, worki
 my own machines. Every number above comes from a log in the repository. In the interest of disclosure:
 Anthropic employs Levent Alpöge, who announced competing claims on 7 December.
 
-**Note:** [PDF link] · **Code and logs:** [GitHub link]
+**Note:** [PDF](https://github.com/aimathpapers/openai-math-lean-check-2026/blob/main/paper/main.pdf) · **Code and logs:** [github.com/aimathpapers/openai-math-lean-check-2026](https://github.com/aimathpapers/openai-math-lean-check-2026)

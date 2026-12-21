@@ -56,3 +56,7 @@ mathematics has been reviewed.
   [`formal-conjectures`](https://github.com/google-deepmind/formal-conjectures) (Apache-2.0). Those
   excerpts remain under their original licences.
 - **No OpenAI proof code is included.** To re-run anything, clone `openai/math` at the commit above.
+
+## Licence
+
+Apache-2.0 (see `LICENSE` and `NOTICE`). Copyright 2026 John Savva, Independent Researcher.
