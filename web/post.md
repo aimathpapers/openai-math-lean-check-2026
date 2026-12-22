@@ -49,23 +49,25 @@ This matches Sutherland's result.
    "Main", yet OpenAI's own notes list them under the published papers.
    - One of the three, "sharp higher abc", is abc made uniform over every number field. That is much
      stronger than abc itself.
-   - The effective Zilber–Pink theorems assume that algebraic models exist for every mixed Shimura
-     variety, and nothing in the release constructs them. If a slip in how that assumption is written
-     down meant it could never hold, the theorems would be true but empty.
 
-3. **A bug in nanoda, not in the proof.** When a proof says "let x of type T be v", nanoda forgets T and
+3. **One assumption is never shown to hold.** The effective Zilber–Pink theorems assume that algebraic
+   models exist for every mixed Shimura variety, and nothing in the release constructs them. If a slip
+   in how that assumption is written down meant it could never hold, the theorems would be true but
+   empty.
+
+4. **A bug in nanoda, not in the proof.** When a proof says "let x of type T be v", nanoda forgets T and
    works out the type from v. In one proof that loses information, and nanoda rejects a valid step.
    - Lean's own kernel accepts the original term and rejects the version with T forgotten, at exactly
      the same place.
    - A pending fix for nanoda removes the cause, but its write-up mentions only speed and memory
      problems. This case shows the cause can also produce wrong rejections.
 
-4. **One 13-line lemma explains a memory blow-up.** The Zilber–Pink proof contains a short lemma that
+5. **One 13-line lemma explains a memory blow-up.** The Zilber–Pink proof contains a short lemma that
    checks in about 4 seconds when the checker sees what the compiler saw. When the checker sees every
    definition in full, as Comparator requires, its memory grows by about 9 GB a minute. That is a
    concrete example of a performance problem already reported to the Lean developers.
 
-5. **A re-check of every compiled module.** I re-checked all 46,808 compiled modules in a way that
+6. **A re-check of every compiled module.** I re-checked all 46,808 compiled modules in a way that
    finishes, whereas whole-library checks of this release have been running out of memory.
 
 ## What none of this means
