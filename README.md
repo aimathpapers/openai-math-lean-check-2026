@@ -7,7 +7,7 @@ results. We checked 68 of its 455 Comparator challenges, between 12 and 21 Decem
 `0a7d702`.
 
 - **Note:** [`paper/main.pdf`](paper/main.pdf) (source `paper/main.tex`)
-- **Web post:** [`web/post.md`](web/post.md)
+- **Web post:** https://www.beyond-plausible.com/openai-abc-lean-check/ (source: [`web/post.md`](web/post.md))
 
 ## Summary
 
